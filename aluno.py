@@ -47,7 +47,7 @@ def validar_nota(nota):
         raise ValueError("Nota inválida. A nota deve estar entre 0 e 10.")
 
     if round(nota, 1) != nota:
-        raise ValueError("Nota inválida. A nota deve ter no máximo duas casas decimais.")
+        raise ValueError("Nota inválida. A nota deve ter no máximo uma casa decimal.")
 
 
 def validar_nome(nome):

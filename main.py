@@ -37,14 +37,17 @@ while True:
             continue
           
         try:
-            nota1 = float(input("Digite a primeira nota: "))
-            validar_nota(nota1)
+            entrada = input("Digite a primeira nota: ")
+            validar_nota(entrada)
+            nota1 = float(entrada)
 
-            nota2 = float(input("Digite a segunda nota: "))
-            validar_nota(nota2)
+            entrada = input("Digite a segunda nota: ")
+            validar_nota(entrada)
+            nota2 = float(entrada)
 
-            nota3 = float(input("Digite a terceira nota: "))
-            validar_nota(nota3)
+            entrada = input("Digite a terceira nota: ")
+            validar_nota(entrada)
+            nota3 = float(entrada)
             
         except ValueError as e:
             print(e)
@@ -133,7 +136,7 @@ while True:
 
         media_geral = calcular_media_geral_da_turma(alunos)
 
-        print(f"Média geral da turma: {media_geral:.2f}")
+        print(f"Média geral da turma: {media_geral:.1f}")
 
     elif opcao == "6":
 
@@ -155,7 +158,7 @@ while True:
         if melhores_alunos:
             print("Melhores alunos da turma:")
             for aluno in melhores_alunos:
-                print(f"Nome: {aluno['nome']}, Média: {aluno['media']:.2f}")
+                print(f"Nome: {aluno['nome']}, Média: {aluno['media']:.1f}")
         else:
             print("Não existem alunos cadastrados.")
 
@@ -166,7 +169,7 @@ while True:
 
             print("Alunos ordenados por média:")
             for aluno in alunos_ordenados:
-                print(f"Nome: {aluno['nome']}, Média: {aluno['media']:.2f}")
+                print(f"Nome: {aluno['nome']}, Média: {aluno['media']:.1f}")
         else:
             print("Não existem alunos cadastrados.")
 
