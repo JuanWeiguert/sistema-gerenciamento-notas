@@ -85,6 +85,10 @@ def test_validar_nota_com_uma_casa_decimal():
 def test_validar_nota_com_duas_casas_decimais():
     with pytest.raises(ValueError):
         validar_nota(7.55)
+
+def test_validar_nota_tipo_invalido():
+    with pytest.raises(ValueError, match="A nota deve ser um número"):
+        validar_nota([])
     
 
 def test_validar_nome_valido():
