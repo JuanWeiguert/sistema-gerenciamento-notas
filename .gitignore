@@ -6,3 +6,6 @@ venv/
 alunos.json
 .coverage
 htmlcov/
+
+# Relatórios de cobertura e testes de mutação
+coverage/

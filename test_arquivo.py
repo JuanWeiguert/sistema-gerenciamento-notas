@@ -59,7 +59,12 @@ def test_salvar_aluno_com_acentos_em_arquivo_json(tmp_path):
     assert caminho_arquivo.exists()
 
     with open(caminho_arquivo, 'r', encoding="utf-8") as arquivo:
-        dados_salvos = json.load(arquivo)
+        conteudo_bruto = arquivo.read()
+
+    assert "José" in conteudo_bruto
+    assert "Jos\\u00e9" not in conteudo_bruto
+
+    dados_salvos = json.loads(conteudo_bruto)
 
     assert len(dados_salvos) == 2
     assert dados_salvos[0]["nome"] == "José"
@@ -127,5 +132,3 @@ def test_carregar_alunos_com_acentos(tmp_path):
     assert alunos_carregados[0]["situacao"] == "Recuperação"
     assert alunos_carregados[1]["situacao"] == "Reprovado"
     assert alunos_carregados[2]["situacao"] == "Aprovado"
-    
-

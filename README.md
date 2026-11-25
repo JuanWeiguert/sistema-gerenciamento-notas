@@ -53,6 +53,8 @@ O projeto implementa operações de gerenciamento de alunos e utiliza testes aut
 | JSON | Persistência de dados |
 | Git | Controle de versão |
 | GitHub | Hospedagem e gerenciamento do repositório |
+| pytest-cov | Análise da cobertura de código |
+| pytest-gremlins | Execução de testes de mutação |
 
 ## Estrutura do projeto
 
@@ -108,10 +110,10 @@ Ativação no Windows:
 .venv\Scripts\activate
 ```
 
-### 5. Instalar a dependência de testes
+### 5. Instalar as dependência de testes
 
 ```bash
-python -m pip install pytest
+python -m pip install pytest pytest-cov pytest-gremlins
 ```
 
 ### 6. Executar a aplicação
@@ -158,9 +160,74 @@ python -m pytest -v test_arquivo.py
 
 ### Resultados dos testes
 
-**Último resultado informado: 91 testes aprovados.**
+**Último resultado informado: 103 testes aprovados.**
 
-Os testes são utilizados para verificar as regras implementadas e identificar possíveis regressões durante a evolução do projeto.
+Na execução mais recente, todos os 103 testes da suíte foram aprovados, verificando os comportamentos implementados e contribuindo para a identificação de possíveis regressões.
+
+## Cobertura de código
+
+A cobertura de código foi avaliada utilizando o **pytest-cov**, permitindo identificar quais instruções dos módulos monitorados foram executadas durante os testes.
+
+### Executar a cobertura
+
+```bash
+python -m pytest --cov=aluno --cov=arquivo --cov-report=term-missing
+```
+
+### Resultados da cobertura
+
+- **aluno.py:** 136 de 136 instruções executadas (100%).
+- **arquivo.py:** 11 de 11 instruções executadas (100%).
+- **Cobertura total:** 147 de 147 instruções executadas (100%).
+
+O resultado demonstra que todas as instruções contabilizadas nos módulos avaliados foram executadas pela suíte de testes. Entretanto, a cobertura de código, isoladamente, não garante a ausência de defeitos.
+
+## Testes de mutação
+
+Além dos testes automatizados convencionais, o projeto utiliza **testes de mutação**, por meio da ferramenta **pytest-gremlins**, para avaliar a capacidade da suíte de testes de identificar alterações introduzidas intencionalmente no código.
+
+A técnica consiste em gerar pequenas modificações no código-fonte, chamadas de mutantes, e verificar se os testes automatizados conseguem identificá-las.
+
+- **Mutantes detectados (Zapped):** alterações identificadas pelos testes.
+- **Mutantes sobreviventes (Survived):** alterações que não provocaram falhas na suíte de testes.
+
+### Executar os testes de mutação
+
+```bash
+python -m pytest --gremlins --gremlin-targets=aluno.py,arquivo.py --gremlin-report=html --gremlin-report=json
+```
+
+### Resultados dos testes de mutação
+
+Durante o desenvolvimento, foram realizadas avaliações para identificar oportunidades de melhoria na suíte de testes.
+
+**Execução inicial:**
+- Testes aprovados: 92.
+- Mutantes gerados: 94.
+- Mutantes detectados: 79.
+- Mutantes sobreviventes: 15.
+- Taxa de detecção: **84,04%**.
+
+**Execução mais recente:**
+- Testes aprovados: 103.
+- Mutantes gerados: 94.
+- Mutantes detectados: 94.
+- Mutantes sobreviventes: 0.
+- Taxa de detecção: **100%**.
+
+A taxa de detecção é calculada pela seguinte fórmula:
+
+```text
+Taxa de detecção = (Mutantes detectados / Mutantes gerados) × 100
+```
+
+Após analisar os mutantes sobreviventes da execução inicial, foram aprimorados os casos de teste, incluindo verificações de limites, validação de entradas, tratamento de exceções e persistência de dados JSON.
+
+Na execução mais recente, todos os mutantes gerados foram detectados pela suíte de testes.
+
+**Observação:** as duas avaliações foram realizadas utilizando a ferramenta pytest-gremlins, com os mesmos módulos como alvo (aluno.py e arquivo.py) e a partir da raiz do projeto. Ambas geraram 94 mutantes. Entretanto, como os relatórios JSON não foram comparados para confirmar a identidade exata de cada mutante, a análise considera os resultados registrados em cada execução.
+
+O resultado de 100% refere-se exclusivamente aos mutantes gerados e avaliados na execução mais recente e não representa garantia de ausência de defeitos no sistema.
 
 ## Qualidade de software
 

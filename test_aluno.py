@@ -1,8 +1,8 @@
 import pytest
-from aluno import calcular_media, melhores_alunos_da_turma, verificar_situacao, gerar_boletim, adicionar_aluno, buscar_aluno, remover_aluno, atualizar_notas, calcular_media_geral_da_turma, contar_situacoes_da_turma, melhores_alunos_da_turma, ordenar_alunos_por_media, validar_nome, validar_nota, buscar_aluno_por_media     
+from aluno import calcular_media, melhores_alunos_da_turma, verificar_situacao, gerar_boletim, adicionar_aluno, buscar_aluno, remover_aluno, atualizar_notas, calcular_media_geral_da_turma, contar_situacoes_da_turma, melhores_alunos_da_turma, ordenar_alunos_por_media, validar_nome, validar_nota, buscar_aluno_por_media
 
 def test_calcular_media():
-    
+
     resultado = calcular_media(8, 7, 9)
 
     assert resultado == 8
@@ -19,46 +19,84 @@ def test_calcular_media_none():
     ]
 
     for notas in casos:
-        with pytest.raises(ValueError):
+        with pytest.raises(ValueError, match="Nenhuma das notas pode ser None"):
             calcular_media(*notas)
 
-def test_calcular_media_negativa():
+def test_calcular_primeira_media_negativa():
 
     with pytest.raises(ValueError):
         calcular_media(-1, 7, 9)
 
-def test_calcular_media_maior_que_dez():
-    
+def test_calcular_segunda_media_negativa():
+
+     with pytest.raises(ValueError):
+            calcular_media(1, -7, 9)
+
+def test_calcular_terceira_media_negativa():
+
+     with pytest.raises(ValueError):
+            calcular_media(1, 7, -9)
+
+def test_calcular_primeira_da_media_maior_que_dez():
+
     with pytest.raises(ValueError):
         calcular_media(11, 7, 9)
-  
+
+def test_calcular_segunda_da_media_maior_que_dez():
+
+    with pytest.raises(ValueError):
+        calcular_media(7, 11, 9)
+
+def test_calcular_terceira_da_media_maior_que_dez():
+
+    with pytest.raises(ValueError):
+        calcular_media(7, 9, 11)
+
 def test_calcular_media_decimal():
-    
+
     resultado = calcular_media(8.5, 7.2, 9.1)
 
     assert resultado == pytest.approx((8.5 + 7.2 + 9.1) / 3, rel=1e-9)
 
 def test_calcular_media_texto():
-    
+
     with pytest.raises(ValueError):
         calcular_media("oito", 7, 9)
 
+def test_calcular_media_notas_zero():
+
+    resultado = calcular_media(0, 0, 0)
+    assert resultado == 0
+
+def test_calcular_media_notas_dez():
+
+    resultado = calcular_media(10, 10, 10)
+    assert resultado == 10
+
+def test_calcular_segunda_media_negativa_proxima_de_zero():
+    with pytest.raises(ValueError):
+        calcular_media(8, -0.5, 9)
+
+def test_calcular_terceira_media_negativa_proxima_de_zero():
+    with pytest.raises(ValueError):
+        calcular_media(8, 7, -0.5)
+
 
 def test_validar_nota_none():
-    
+
     with pytest.raises(ValueError):
         validar_nota(None)
 
 def test_validar_nota_zero():
-    
+
     validar_nota(0)
 
 def test_validar_nota_dez():
-    
+
     validar_nota(10)
 
 def test_validar_nota_texto():
-    
+
     with pytest.raises(ValueError):
         validar_nota("sete")
 
@@ -66,18 +104,22 @@ def test_validar_nota_decimal_valida():
     validar_nota(8.5)
 
 def test_validar_nota_decimal():
-    
+
     with pytest.raises(ValueError):
         validar_nota(11.5)
 
 def test_validar_nota_negativa():
-    
+
     with pytest.raises(ValueError):
         validar_nota(-1)
 
 def test_validar_nota_string_vazia():
-    with pytest.raises(ValueError):
+    with pytest.raises(ValueError, match="A nota não pode ficar vazia"):
         validar_nota("")
+
+def test_validar_nota_string_com_espacos():
+    with pytest.raises(ValueError,  match="A nota não pode ficar vazia"):
+        validar_nota("   ")
 
 def test_validar_nota_com_uma_casa_decimal():
     validar_nota(7.5)
@@ -89,93 +131,97 @@ def test_validar_nota_com_duas_casas_decimais():
 def test_validar_nota_tipo_invalido():
     with pytest.raises(ValueError, match="A nota deve ser um número"):
         validar_nota([])
-    
+
+def test_validar_nota_maior_que_dez_proxima_do_limite():
+    with pytest.raises(ValueError):
+        validar_nota(10.5)
+
 
 def test_validar_nome_valido():
-    
+
         validar_nome("Juan")
 
 def test_validar_nome_apenas_numeros():
-  
+
         with pytest.raises(ValueError):
             validar_nome("1")
 
 def test_validar_nome_vazio():
-    
+
     with pytest.raises(ValueError):
         validar_nome("")
 
 def test_validar_nome_espacos():
-    
+
     with pytest.raises(ValueError):
         validar_nome("   ")
 
 def test_validar_nome_string():
-    
+
     with pytest.raises(ValueError):
         validar_nome(123)
 
 def test_validar_nome_tamanho_maximo():
-    
+
     with pytest.raises(ValueError):
         validar_nome("a" * 51)
 
 def test_validar_nome_limite_exato():
-    
+
      validar_nome("a" * 50)
 
 
 def test_aluno_aprovado():
 
-    resultado = verificar_situacao(8, 7, 9) 
+    resultado = verificar_situacao(8, 7, 9)
     assert resultado == "Aprovado"
 
 def test_aluno_reprovado():
-   
-   resultado = verificar_situacao(4, 5, 3) 
-   
+
+   resultado = verificar_situacao(4, 5, 3)
+
    assert resultado == "Reprovado"
 
 def test_aluno_media_abaixo_de_cinco_proximo_do_limite():
-  
-    resultado = verificar_situacao(4.9, 4.8, 4.7) 
+
+    resultado = verificar_situacao(4.9, 4.8, 4.7)
     assert resultado == "Reprovado"
 
 def test_aluno_com_media_sete():
-    
-     resultado = verificar_situacao(7, 7, 7) 
+
+     resultado = verificar_situacao(7, 7, 7)
 
      assert resultado == "Aprovado"
 
 def test_aluno_em_recuperacao():
-    
-      resultado = verificar_situacao(5, 6, 6) 
+
+      resultado = verificar_situacao(5, 6, 6)
 
       assert resultado == "Recuperação"
 
 def test_aluno_com_media_cinco():
-    
-    resultado = verificar_situacao(5, 5, 5) 
+
+    resultado = verificar_situacao(5, 5, 5)
 
     assert resultado == "Recuperação"
 
 def test_nota_maior_que_dez_dar_erro():
-    
+
     with pytest.raises(ValueError):
-        verificar_situacao(11, 8, 9) 
+        verificar_situacao(11, 8, 9)
 
 def test_nota_negativa_dar_erro():
-    
+
     with pytest.raises(ValueError):
         verificar_situacao(-1, 8, 9)
 
 def test_segunda_nota_maior_que_dez_dar_erro():
-    
+
     with pytest.raises(ValueError):
         verificar_situacao(8, 11, 9)
 
 def test_segunda_nota_negativa_dar_erro():
-    
+
     with pytest.raises(ValueError):
         verificar_situacao(8, -1, 9)
 
@@ -185,21 +231,21 @@ def test_terceira_nota_maior_que_dez_dar_erro():
         verificar_situacao(8, 7, 11)
 
 def test_terceira_nota_negativa_dar_erro():
-    
+
     with pytest.raises(ValueError):
         verificar_situacao(8, 7, -1)
 
 
 def test_gerar_boletim_aluno_aprovado():
-    
+
     boletim = gerar_boletim("Juan", 8, 7, 9) # media = 8, aprovado
-  
+
     assert boletim["nome"] == "Juan"
     assert boletim["media"] == 8
     assert boletim["situacao"] == "Aprovado"
 
 def test_gerar_boletim_aluno_reprovado():
-    
+
     boletim = gerar_boletim("Carlos", 4, 5, 3) # media = 4, reprovado
 
     assert boletim["nome"] == "Carlos"
@@ -207,7 +253,7 @@ def test_gerar_boletim_aluno_reprovado():
     assert boletim["situacao"] == "Reprovado"
 
 def test_gerar_boletim_com_notas():
-   
+
     boletim = gerar_boletim("Maria", 5, 6, 6) # media = 5.67, recuperação
     assert boletim["nome"] == "Maria"
     assert boletim["nota1"] == 5
@@ -222,18 +268,18 @@ def test_gerar_boletim_nome_vazio_deve_dar_erro():
         gerar_boletim("  ", 8, 7, 9)
 
 def test_gerar_boletim_nome_maior_que_50_caracteres_deve_dar_erro():
-    
+
     with pytest.raises(ValueError):
         gerar_boletim("a" * 51, 8, 7, 9)
 
 def test_gerar_boletim_nota_invalida():
-    
+
     with pytest.raises(ValueError):
         gerar_boletim("Juan", 11, 7, 9)
 
 
 def test_adicionar_aluno_na_lista():
-    
+
     alunos = []
 
     adicionar_aluno(alunos, "Juan", 8, 7, 9) # media = 8, aprovado
@@ -258,7 +304,7 @@ def test_adicionar_aluno_nota_invalida():
     with pytest.raises(ValueError):
         adicionar_aluno(alunos, "Juan", 11, 7, 9) # nota inválida
 
-    assert len(alunos) == 0  
+    assert len(alunos) == 0
 
 def test_adicionar_aluno_nome_igual():
     alunos = []
@@ -266,7 +312,7 @@ def test_adicionar_aluno_nome_igual():
     adicionar_aluno(alunos, "Juan", 8, 7, 9) # media = 8, aprovado
 
     with pytest.raises(ValueError):
-        adicionar_aluno(alunos, "Juan", 4, 5, 3) 
+        adicionar_aluno(alunos, "Juan", 4, 5, 3)
 
     assert len(alunos) == 1
     assert alunos[0]["nome"] == "Juan"
@@ -281,36 +327,46 @@ def test_adicionar_aluno_nome_igual_maiusculas_minusculas():
 
     assert len(alunos) == 1
     assert alunos[0]["nome"] == "Juan"
-    
+
+
+def test_adicionar_aluno_retorna_lista_atualizada():
+    alunos = []
+
+    resultado = adicionar_aluno(alunos, "Juan", 8, 7, 9)
+
+    assert resultado is alunos
+    assert len(resultado) == 1
+    assert resultado[0]["nome"] == "Juan"
+
 
 def test_buscar_aluno_pelo_nome():
 
     alunos = []
 
-    adicionar_aluno(alunos, "Juan", 8, 7, 9) 
-    adicionar_aluno(alunos, "Maria", 5, 6, 6) 
+    adicionar_aluno(alunos, "Juan", 8, 7, 9)
+    adicionar_aluno(alunos, "Maria", 5, 6, 6)
 
     aluno_encontrado = buscar_aluno(alunos, "Maria")
 
     assert aluno_encontrado["nome"] == "Maria"
     assert aluno_encontrado["media"] == 17 / 3
-    assert aluno_encontrado["situacao"] == "Recuperação"  
+    assert aluno_encontrado["situacao"] == "Recuperação"
 
 def test_buscar_aluno_inexistente():
- 
+
     alunos = []
 
-    adicionar_aluno(alunos, "Juan", 8, 7, 9) 
+    adicionar_aluno(alunos, "Juan", 8, 7, 9)
 
     aluno = buscar_aluno(alunos, "Carlos")
 
     assert aluno is None
 
 def test_buscar_aluno_com_apenas_espacos_deve_dar_erro():
-  
+
     alunos = []
 
-    adicionar_aluno(alunos, "Juan", 8, 7, 9) 
+    adicionar_aluno(alunos, "Juan", 8, 7, 9)
 
     with pytest.raises(ValueError):
         buscar_aluno(alunos, "  ")
@@ -356,13 +412,16 @@ def test_buscar_aluno_com_acentos_e_espacos():
 
 
 def test_remover_aluno_da_lista():
-   
+
     alunos = []
-  
+
     adicionar_aluno(alunos, "Juan", 8, 7, 9)
     adicionar_aluno(alunos, "Maria", 5, 6, 6)
 
-    remover_aluno(alunos, "Maria")
+    aluno_removido = remover_aluno(alunos, "Maria")
+
+    assert aluno_removido["nome"] == "Maria"
+    assert aluno_removido["media"] == 17 / 3
 
     assert len(alunos) == 1
     assert alunos[0]["nome"] == "Juan"
@@ -402,31 +461,32 @@ def test_atualizar_notas_do_aluno():
     alunos = []
 
     adicionar_aluno(alunos, "Juan", 8, 7, 9) # media = 8, aprovado
-    atualizar_notas(alunos, "Juan", 4, 6, 9) # media = 6.33, recuperação
 
-    aluno = buscar_aluno(alunos, "Juan")
+    aluno = atualizar_notas(alunos, "Juan", 4, 6, 9) # media = 6.33, recuperação
 
+    assert aluno ["nome"] == "Juan"
     assert aluno["nota1"] == 4
     assert aluno["nota2"] == 6
     assert aluno["nota3"] == 9
     assert aluno["media"] == 19 / 3
-    assert aluno["situacao"] == "Recuperação" 
+    assert aluno["situacao"] == "Recuperação"
+    assert buscar_aluno(alunos, "Juan") is aluno
 
 def test_atualizar_notas_aluno_inexistente():
- 
+
     alunos = []
 
-    adicionar_aluno(alunos, "Juan", 8, 7, 9) 
+    adicionar_aluno(alunos, "Juan", 8, 7, 9)
 
-    resultado = atualizar_notas(alunos, "Carlos", 4, 6, 9) 
+    resultado = atualizar_notas(alunos, "Carlos", 4, 6, 9)
 
-    assert resultado is None  
+    assert resultado is None
 
 def test_atualizar_notas_maior_que_10_deve_dar_erro():
 
     alunos = []
 
-    adicionar_aluno(alunos, "Juan", 8, 7, 9) 
+    adicionar_aluno(alunos, "Juan", 8, 7, 9)
 
     with pytest.raises(ValueError):
         atualizar_notas(alunos, "Juan", 12, 6, 9)
@@ -438,7 +498,7 @@ def test_atualizar_notas_com_nota_negativa_deve_dar_erro():
     adicionar_aluno(alunos, "Juan", 8, 7, 9)
 
     with pytest.raises(ValueError):
-        atualizar_notas(alunos, "Juan", -1, 6, 9)  
+        atualizar_notas(alunos, "Juan", -1, 6, 9)
 
 def test_atualizar_notas_com_nome_vazio_deve_dar_erro():
     alunos = []
@@ -451,7 +511,7 @@ def test_atualizar_notas_com_nome_vazio_deve_dar_erro():
 def test_atualizar_notas_invalidas_nao_altera_aluno():
     alunos = []
 
-    adicionar_aluno(alunos, "Juan", 8, 7, 9) 
+    adicionar_aluno(alunos, "Juan", 8, 7, 9)
 
     with pytest.raises(ValueError):
        atualizar_notas(alunos, "Juan", 12, 6, 9)
@@ -462,9 +522,9 @@ def test_atualizar_notas_invalidas_nao_altera_aluno():
     assert aluno["nota2"] == 7
     assert aluno["nota3"] == 9
     assert aluno["media"] == 8
-    assert aluno["situacao"] == "Aprovado"  
+    assert aluno["situacao"] == "Aprovado"
 
-    
+
 def test_calcular_media_geral_da_turma():
 
     alunos = []
@@ -475,7 +535,7 @@ def test_calcular_media_geral_da_turma():
 
     media = calcular_media_geral_da_turma(alunos)
 
-    assert media == (8 + (17 / 3) + (12 / 3)) / 3    
+    assert media == (8 + (17 / 3) + (12 / 3)) / 3
 
 def test_calcular_media_geral_turma_vazia():
 
@@ -497,7 +557,7 @@ def test_calcular_media_geral_turma_com_um_aluno():
 
 
 def test_contar_situações_da_turma():
-   
+
     alunos = []
 
     adicionar_aluno(alunos, "Juan", 8, 7, 9)  # media = 8, aprovado
@@ -555,7 +615,7 @@ def test_melhores_alunos_vazia():
     alunos = []
 
     melhores_alunos = melhores_alunos_da_turma(alunos)
-   
+
     assert melhores_alunos is None
 
 def test_melhores_alunos_com_empate():
@@ -605,7 +665,7 @@ def test_ordenar_alunos_por_media():
     assert ranking[2]["nome"] == "Carlos"
 
 def test_ordenar_alunos_por_media_turma_vazia():
-  
+
     alunos = []
 
     ranking = ordenar_alunos_por_media(alunos)
@@ -613,7 +673,7 @@ def test_ordenar_alunos_por_media_turma_vazia():
     assert ranking == []
 
 def test_ordenar_alunos_com_lista_original():
-   
+
     alunos = []
 
     adicionar_aluno(alunos, "Carlos", 4, 5, 3)  # media = 4
@@ -654,11 +714,11 @@ def test_buscar_aluno_por_media_com_empate():
     ranking = ordenar_alunos_por_media(alunos)
 
     assert ranking[0]["nome"] == "Juan"
-    assert ranking[1]["nome"] == "Maria"    
+    assert ranking[1]["nome"] == "Maria"
     assert ranking[2]["nome"] == "Carlos"
 
 def test_buscar_aluno_por_media_sem_resultado():
-    
+
     lista_alunos = []
 
     adicionar_aluno(lista_alunos, "Juan", 10, 7, 10)  # media = 9
@@ -675,8 +735,8 @@ def test_buscar_aluno_por_media_turma_vazia():
 
     resultado = buscar_aluno_por_media(lista_alunos, 8)
 
-    assert resultado == []                                                                                          
-    
+    assert resultado == []
+
 def test_buscar_alunos_por_media_com_media_decimal():
     lista_alunos = []
 
