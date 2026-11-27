@@ -1,0 +1,92 @@
+[
+  {
+    "timestamp": "2026-11-23T23:23:56.997928+00:00",
+    "score": 84.04,
+    "by_file": {
+      "C:\\Users\\CACULA\\Documents\\UNINTER\\Aulas Uninter (projetos)\\TDD - Python\\test_aluno.py\\aluno.py": 84.62,
+      "C:\\Users\\CACULA\\Documents\\UNINTER\\Aulas Uninter (projetos)\\TDD - Python\\test_aluno.py\\arquivo.py": 66.67
+    },
+    "by_operator": {
+      "boolean": {
+        "total": 10,
+        "survived": 3
+      },
+      "comparison": {
+        "total": 33,
+        "survived": 2
+      },
+      "boundary": {
+        "total": 26,
+        "survived": 7
+      },
+      "arithmetic": {
+        "total": 7,
+        "survived": 0
+      },
+      "return": {
+        "total": 18,
+        "survived": 3
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-25T20:41:42.977296+00:00",
+    "score": 100.0,
+    "by_file": {
+      "C:\\Users\\CACULA\\Documents\\UNINTER\\Aulas Uninter (projetos)\\TDD - Python\\test_aluno.py\\aluno.py": 100.0,
+      "C:\\Users\\CACULA\\Documents\\UNINTER\\Aulas Uninter (projetos)\\TDD - Python\\test_aluno.py\\arquivo.py": 100.0
+    },
+    "by_operator": {
+      "boolean": {
+        "total": 10,
+        "survived": 0
+      },
+      "comparison": {
+        "total": 33,
+        "survived": 0
+      },
+      "boundary": {
+        "total": 26,
+        "survived": 0
+      },
+      "arithmetic": {
+        "total": 7,
+        "survived": 0
+      },
+      "return": {
+        "total": 18,
+        "survived": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-27T20:25:33.401923+00:00",
+    "score": 100.0,
+    "by_file": {
+      "/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py": 100.0,
+      "/home/cacula/projetos/sistema-gerenciamento-notas/arquivo.py": 100.0
+    },
+    "by_operator": {
+      "boolean": {
+        "total": 10,
+        "survived": 0
+      },
+      "comparison": {
+        "total": 33,
+        "survived": 0
+      },
+      "boundary": {
+        "total": 26,
+        "survived": 0
+      },
+      "arithmetic": {
+        "total": 7,
+        "survived": 0
+      },
+      "return": {
+        "total": 18,
+        "survived": 0
+      }
+    }
+  }
+]

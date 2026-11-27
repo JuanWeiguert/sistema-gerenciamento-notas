@@ -1,0 +1,95 @@
+﻿gremlin_id,file_path,line_number,operator,description,status,killing_test,execution_time_ms
+aluno_bd1d_g001,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,5,boolean,or to and,zapped,unknown,338.77784600008454
+aluno_bd1d_g002,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,8,boolean,not x to x,zapped,unknown,292.8830829996514
+aluno_bd1d_g003,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,comparison,< to <=,zapped,unknown,302.02780900071957
+aluno_bd1d_g004,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,comparison,< to >,zapped,unknown,289.4748520002395
+aluno_bd1d_g005,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,boundary,boundary shift +/-1,zapped,unknown,290.82708500027366
+aluno_bd1d_g006,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,boundary,boundary shift +/-1,zapped,unknown,320.0524140002017
+aluno_bd1d_g007,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,comparison,> to >=,zapped,unknown,288.1555570002092
+aluno_bd1d_g008,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,comparison,> to <,zapped,unknown,291.2221229998977
+aluno_bd1d_g009,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,boundary,boundary shift +/-1,zapped,unknown,288.66004799965594
+aluno_bd1d_g010,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,boundary,boundary shift +/-1,zapped,unknown,276.56956800001353
+aluno_bd1d_g011,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,comparison,< to <=,zapped,unknown,275.38825800002087
+aluno_bd1d_g012,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,comparison,< to >,zapped,unknown,275.03070599959756
+aluno_bd1d_g013,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,boundary,boundary shift +/-1,zapped,unknown,317.06509000014194
+aluno_bd1d_g014,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,boundary,boundary shift +/-1,zapped,unknown,338.65755700026057
+aluno_bd1d_g015,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,comparison,> to >=,zapped,unknown,303.87694599994575
+aluno_bd1d_g016,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,comparison,> to <,zapped,unknown,303.2648689995767
+aluno_bd1d_g017,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,boundary,boundary shift +/-1,zapped,unknown,282.1293870001682
+aluno_bd1d_g018,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,boundary,boundary shift +/-1,zapped,unknown,278.08438899955945
+aluno_bd1d_g019,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,comparison,< to <=,zapped,unknown,281.842594000409
+aluno_bd1d_g020,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,comparison,< to >,zapped,unknown,274.62669600026857
+aluno_bd1d_g021,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,boundary,boundary shift +/-1,zapped,unknown,288.70788699987315
+aluno_bd1d_g022,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,boundary,boundary shift +/-1,zapped,unknown,295.99309700006415
+aluno_bd1d_g023,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,comparison,> to >=,zapped,unknown,280.33529599997564
+aluno_bd1d_g024,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,comparison,> to <,zapped,unknown,266.01212300010957
+aluno_bd1d_g025,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,boundary,boundary shift +/-1,zapped,unknown,273.7716649999129
+aluno_bd1d_g026,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,boundary,boundary shift +/-1,zapped,unknown,270.64624700051354
+aluno_bd1d_g027,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,11,boolean,or to and,zapped,unknown,271.9463559997166
+aluno_bd1d_g028,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,14,arithmetic,+ to -,zapped,unknown,263.77297899944097
+aluno_bd1d_g029,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,14,arithmetic,+ to -,zapped,unknown,277.1110989997396
+aluno_bd1d_g030,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,15,arithmetic,/ to *,zapped,unknown,268.0985020006119
+aluno_bd1d_g031,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,17,return,return value to None,zapped,unknown,262.78335499955574
+aluno_bd1d_g032,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,24,comparison,!= to ==,zapped,unknown,266.0915599999498
+aluno_bd1d_g033,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,26,return,return value to None,zapped,unknown,263.57087999986106
+aluno_bd1d_g034,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,34,boolean,not x to x,zapped,unknown,270.69540599950415
+aluno_bd1d_g035,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,34,boolean,and to or,zapped,unknown,269.5314350003173
+aluno_bd1d_g036,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,43,boolean,not x to x,zapped,unknown,274.44887599995127
+aluno_bd1d_g037,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,46,comparison,< to <=,zapped,unknown,286.2759309991816
+aluno_bd1d_g038,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,46,comparison,< to >,zapped,unknown,268.63141400008317
+aluno_bd1d_g039,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,46,boundary,boundary shift +/-1,zapped,unknown,270.7383070001015
+aluno_bd1d_g040,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,46,boundary,boundary shift +/-1,zapped,unknown,273.37583000007726
+aluno_bd1d_g041,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,46,comparison,> to >=,zapped,unknown,271.83841799978836
+aluno_bd1d_g042,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,46,comparison,> to <,zapped,unknown,269.87575400016794
+aluno_bd1d_g043,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,46,boundary,boundary shift +/-1,zapped,unknown,269.90735799972754
+aluno_bd1d_g044,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,46,boundary,boundary shift +/-1,zapped,unknown,296.909241999856
+aluno_bd1d_g045,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,46,boolean,or to and,zapped,unknown,270.3222899999673
+aluno_bd1d_g046,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,49,comparison,!= to ==,zapped,unknown,266.25626500026556
+aluno_bd1d_g047,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,55,boolean,not x to x,zapped,unknown,264.8972020006113
+aluno_bd1d_g048,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,58,boolean,not x to x,zapped,unknown,264.64800400026434
+aluno_bd1d_g049,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,64,comparison,> to >=,zapped,unknown,273.1494660001772
+aluno_bd1d_g050,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,64,comparison,> to <,zapped,unknown,262.4140919997444
+aluno_bd1d_g051,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,64,boundary,boundary shift +/-1,zapped,unknown,271.0570790004567
+aluno_bd1d_g052,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,64,boundary,boundary shift +/-1,zapped,unknown,266.3158229997862
+aluno_bd1d_g053,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,75,comparison,>= to >,zapped,unknown,276.6285359994072
+aluno_bd1d_g054,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,75,comparison,>= to <,zapped,unknown,267.9270480002742
+aluno_bd1d_g055,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,75,boundary,boundary shift +/-1,zapped,unknown,292.5726310004393
+aluno_bd1d_g056,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,75,boundary,boundary shift +/-1,zapped,unknown,265.43172000037885
+aluno_bd1d_g057,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,76,return,return value to None,zapped,unknown,263.1554919998962
+aluno_bd1d_g058,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,78,comparison,>= to >,zapped,unknown,260.09380699997564
+aluno_bd1d_g059,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,78,comparison,>= to <,zapped,unknown,258.26714699996955
+aluno_bd1d_g060,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,78,boundary,boundary shift +/-1,zapped,unknown,261.7272569996203
+aluno_bd1d_g061,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,78,boundary,boundary shift +/-1,zapped,unknown,256.46001499990234
+aluno_bd1d_g062,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,79,return,return value to None,zapped,unknown,256.8543329998647
+aluno_bd1d_g063,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,82,return,return value to None,zapped,unknown,252.12169699989317
+aluno_bd1d_g064,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,106,return,return value to None,zapped,unknown,276.5461709996089
+aluno_bd1d_g065,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,123,return,return value to None,zapped,unknown,262.4121910002941
+aluno_bd1d_g066,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,134,comparison,== to !=,zapped,unknown,261.8711599998278
+aluno_bd1d_g067,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,135,return,return value to None,zapped,unknown,253.63309600015782
+aluno_bd1d_g068,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,148,return,return value to None,zapped,unknown,248.33704699994996
+aluno_bd1d_g069,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,172,return,return value to None,zapped,unknown,248.25953699928505
+aluno_bd1d_g070,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,177,comparison,== to !=,zapped,unknown,246.48276599964447
+aluno_bd1d_g071,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,177,boundary,boundary shift +/-1,zapped,unknown,253.99746600032813
+aluno_bd1d_g072,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,177,boundary,boundary shift +/-1,zapped,unknown,255.63597099971958
+aluno_bd1d_g073,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,178,return,return value to None,zapped,unknown,243.7036449991865
+aluno_bd1d_g074,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,184,arithmetic,+ to -,zapped,unknown,245.71091399957368
+aluno_bd1d_g075,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,186,arithmetic,/ to *,zapped,unknown,246.7242990005616
+aluno_bd1d_g076,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,187,return,return value to None,zapped,unknown,246.7365089996747
+aluno_bd1d_g077,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,202,arithmetic,+ to -,zapped,unknown,260.722142999839
+aluno_bd1d_g078,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,204,return,return value to None,zapped,unknown,248.84727000062412
+aluno_bd1d_g079,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,209,comparison,== to !=,zapped,unknown,250.20810100068047
+aluno_bd1d_g080,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,209,boundary,boundary shift +/-1,zapped,unknown,244.4763250005053
+aluno_bd1d_g081,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,209,boundary,boundary shift +/-1,zapped,unknown,246.55983800039394
+aluno_bd1d_g082,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,218,comparison,> to >=,zapped,unknown,243.17625099956786
+aluno_bd1d_g083,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,218,comparison,> to <,zapped,unknown,243.20438699942315
+aluno_bd1d_g084,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,221,comparison,== to !=,zapped,unknown,248.94513900017046
+aluno_bd1d_g085,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,224,return,return value to None,zapped,unknown,250.1251459998457
+aluno_bd1d_g086,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,231,arithmetic,+ to -,zapped,unknown,261.7169190007189
+aluno_bd1d_g087,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,232,comparison,> to >=,zapped,unknown,254.50230900059978
+aluno_bd1d_g088,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,232,comparison,> to <,zapped,unknown,279.4643629995335
+aluno_bd1d_g089,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,237,return,return value to None,zapped,unknown,254.7790630005693
+aluno_bd1d_g090,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,244,comparison,== to !=,zapped,unknown,251.85405499996705
+aluno_bd1d_g091,/home/cacula/projetos/sistema-gerenciamento-notas/aluno.py,247,return,return value to None,zapped,unknown,254.23584199961624
+arquivo_fdd4_g001,/home/cacula/projetos/sistema-gerenciamento-notas/arquivo.py,11,boolean,False to True,zapped,unknown,264.1278040000543
+arquivo_fdd4_g002,/home/cacula/projetos/sistema-gerenciamento-notas/arquivo.py,24,return,return value to None,zapped,unknown,249.02426799962996
+arquivo_fdd4_g003,/home/cacula/projetos/sistema-gerenciamento-notas/arquivo.py,28,return,return value to None,zapped,unknown,249.23810299969773
