@@ -1,0 +1,224 @@
+[job-id] 8597b3c8a3554acaa33d16d517f23d0d
+aluno.py core/ReplaceBinaryOperator_Add_Mul 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+=== DIFF ===
+--- mutation diff ---
+--- a/aluno.py
++++ b/aluno.py
+@@ -228,7 +228,7 @@
+ 
+     ranking = lista_alunos.copy()  
+     for i in range(len(ranking)): 
+-        for j in range(i + 1, len(ranking)): 
++        for j in range(i * 1, len(ranking)): 
+             if ranking[j]["media"] > ranking[i]["media"]:
+                 temporario = ranking[i] 
+                 ranking[i] = ranking[j] 
+============
+[job-id] f5e645039f074983ae441e4bc3fe3c0e
+aluno.py core/ReplaceBinaryOperator_Add_FloorDiv 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+=== DIFF ===
+--- mutation diff ---
+--- a/aluno.py
++++ b/aluno.py
+@@ -228,7 +228,7 @@
+ 
+     ranking = lista_alunos.copy()  
+     for i in range(len(ranking)): 
+-        for j in range(i + 1, len(ranking)): 
++        for j in range(i // 1, len(ranking)): 
+             if ranking[j]["media"] > ranking[i]["media"]:
+                 temporario = ranking[i] 
+                 ranking[i] = ranking[j] 
+============
+[job-id] f62a60ee61e34eac996c223558742abd
+aluno.py core/ReplaceBinaryOperator_Add_Pow 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+=== DIFF ===
+--- mutation diff ---
+--- a/aluno.py
++++ b/aluno.py
+@@ -228,7 +228,7 @@
+ 
+     ranking = lista_alunos.copy()  
+     for i in range(len(ranking)): 
+-        for j in range(i + 1, len(ranking)): 
++        for j in range(i ** 1, len(ranking)): 
+             if ranking[j]["media"] > ranking[i]["media"]:
+                 temporario = ranking[i] 
+                 ranking[i] = ranking[j] 
+============
+[job-id] fe14bec0ddbf4cee93485ab58c3c9189
+aluno.py core/ReplaceBinaryOperator_Add_LShift 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+=== DIFF ===
+--- mutation diff ---
+--- a/aluno.py
++++ b/aluno.py
+@@ -228,7 +228,7 @@
+ 
+     ranking = lista_alunos.copy()  
+     for i in range(len(ranking)): 
+-        for j in range(i + 1, len(ranking)): 
++        for j in range(i << 1, len(ranking)): 
+             if ranking[j]["media"] > ranking[i]["media"]:
+                 temporario = ranking[i] 
+                 ranking[i] = ranking[j] 
+============
+[job-id] 7e740e105039416d916a3043b81443e4
+aluno.py core/ReplaceBinaryOperator_Add_BitOr 4
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+=== DIFF ===
+--- mutation diff ---
+--- a/aluno.py
++++ b/aluno.py
+@@ -228,7 +228,7 @@
+ 
+     ranking = lista_alunos.copy()  
+     for i in range(len(ranking)): 
+-        for j in range(i + 1, len(ranking)): 
++        for j in range(i | 1, len(ranking)): 
+             if ranking[j]["media"] > ranking[i]["media"]:
+                 temporario = ranking[i] 
+                 ranking[i] = ranking[j] 
+============
+[job-id] 6253b0d0864743fe94b2601caa44a7d4
+aluno.py core/ReplaceComparisonOperator_Eq_LtE 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+=== DIFF ===
+--- mutation diff ---
+--- a/aluno.py
++++ b/aluno.py
+@@ -174,7 +174,7 @@
+ 
+ def calcular_media_geral_da_turma(lista_alunos):
+ 
+-    if len(lista_alunos) == 0:
++    if len(lista_alunos) <= 0:
+         return 0  
+  
+     soma = 0
+============
+[job-id] 646518512bd14153bd104178c46124c0
+aluno.py core/ReplaceComparisonOperator_Eq_LtE 2
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+=== DIFF ===
+--- mutation diff ---
+--- a/aluno.py
++++ b/aluno.py
+@@ -206,7 +206,7 @@
+ 
+ def melhores_alunos_da_turma(lista_alunos):
+ 
+-    if len(lista_alunos) == 0:
++    if len(lista_alunos) <= 0:
+         return None  
+ 
+     melhor_aluno = lista_alunos[0]
+============
+[job-id] 9308f8c0f23647ca8435864bf0aa9d22
+aluno.py core/ReplaceComparisonOperator_Eq_GtE 3
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+=== DIFF ===
+--- mutation diff ---
+--- a/aluno.py
++++ b/aluno.py
+@@ -218,7 +218,7 @@
+         if aluno["media"] > melhor_aluno["media"]:
+             melhor_aluno = aluno  
+             melhores_alunos = [aluno] 
+-        elif aluno["media"] == melhor_aluno["media"]:
++        elif aluno["media"] >= melhor_aluno["media"]:
+            melhores_alunos.append(aluno) 
+ 
+     return melhores_alunos
+============
+[job-id] a0ac30fd77ec4649ba81756e7fa4660e
+aluno.py core/ReplaceComparisonOperator_NotEq_Lt 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+=== DIFF ===
+--- mutation diff ---
+--- a/aluno.py
++++ b/aluno.py
+@@ -21,7 +21,7 @@
+     nome = unicodedata.normalize("NFD", nome)
+     nome = "".join(
+         caractere for caractere in nome
+-        if unicodedata.category(caractere) != "Mn"
++        if unicodedata.category(caractere) < "Mn"
+     )
+     return nome.strip().lower()
+ 
+============
+[job-id] d5f467a7f2bb4b50bb55bf3e50aa497e
+aluno.py core/ReplaceComparisonOperator_NotEq_Lt 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+=== DIFF ===
+--- mutation diff ---
+--- a/aluno.py
++++ b/aluno.py
+@@ -46,7 +46,7 @@
+     if nota < 0 or nota > 10:
+         raise ValueError("Nota inválida. A nota deve estar entre 0 e 10.")
+ 
+-    if round(nota, 1) != nota:
++    if round(nota, 1) < nota:
+         raise ValueError("Nota inválida. A nota deve ter no máximo uma casa decimal.")
+ 
+ 
+============
+[job-id] 1955e86c89994e6590b2659f4762b55d
+aluno.py core/NumberReplacer 47
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+=== DIFF ===
+--- mutation diff ---
+--- a/aluno.py
++++ b/aluno.py
+@@ -228,7 +228,7 @@
+ 
+     ranking = lista_alunos.copy()  
+     for i in range(len(ranking)): 
+-        for j in range(i + 1, len(ranking)): 
++        for j in range(i + 0, len(ranking)): 
+             if ranking[j]["media"] > ranking[i]["media"]:
+                 temporario = ranking[i] 
+                 ranking[i] = ranking[j] 
+============
+[job-id] 51d10cd544b34c7c810c15bde189fdc0
+aluno.py core/NumberReplacer 50
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+=== DIFF ===
+--- mutation diff ---
+--- a/aluno.py
++++ b/aluno.py
+@@ -241,7 +241,7 @@
+     resultado = []
+ 
+     for aluno in lista_alunos:
+-        if round(aluno["media"], 1) == round(media, 1):
++        if round(aluno["media"], 1) == round(media, 2):
+             resultado.append(aluno) 
+ 
+     return resultado
+============
+[job-id] 9f474994b7a54a6c8b34159745772aa5
+aluno.py core/ZeroIterationForLoop 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+=== DIFF ===
+--- mutation diff ---
+--- a/aluno.py
++++ b/aluno.py
+@@ -67,7 +67,7 @@
+ 
+ def verificar_situacao(nota1, nota2, nota3):
+ 
+-    for nota in [nota1, nota2, nota3]:
++    for nota in []:
+         validar_nota(nota)
+ 
+     media = calcular_media(nota1, nota2, nota3)
+============
+total jobs: 298
+complete: 298 (100.00%)
+surviving mutants: 13 (4.36%)
