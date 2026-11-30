@@ -1,0 +1,15 @@
+[job-id] 8d89130e6957416faf4bcaacb9e86b84
+arquivo.py core/ReplaceFalseWithTrue 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] f464e2b0ecf14604b977d54db07c1713
+arquivo.py core/ExceptionReplacer 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.KILLED
+[job-id] b1df9a18f87a4450a6012bf40aed5978
+arquivo.py core/NumberReplacer 0
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+[job-id] bc64000a8a2e4d0fa30bb4137a24e6e2
+arquivo.py core/NumberReplacer 1
+worker outcome: WorkerOutcome.NORMAL, test outcome: TestOutcome.SURVIVED
+total jobs: 4
+complete: 4 (100.00%)
+surviving mutants: 2 (50.00%)
