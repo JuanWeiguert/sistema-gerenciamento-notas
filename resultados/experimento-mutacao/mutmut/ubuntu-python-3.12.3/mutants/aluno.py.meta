@@ -1,0 +1,3204 @@
+{
+    "exit_code_by_key": {
+        "aluno.x_calcular_media__mutmut_1": 1,
+        "aluno.x_calcular_media__mutmut_2": 1,
+        "aluno.x_calcular_media__mutmut_3": 1,
+        "aluno.x_calcular_media__mutmut_4": 1,
+        "aluno.x_calcular_media__mutmut_5": 1,
+        "aluno.x_calcular_media__mutmut_6": 1,
+        "aluno.x_calcular_media__mutmut_7": 0,
+        "aluno.x_calcular_media__mutmut_8": 1,
+        "aluno.x_calcular_media__mutmut_9": 1,
+        "aluno.x_calcular_media__mutmut_10": 1,
+        "aluno.x_calcular_media__mutmut_11": 1,
+        "aluno.x_calcular_media__mutmut_12": 0,
+        "aluno.x_calcular_media__mutmut_13": 0,
+        "aluno.x_calcular_media__mutmut_14": 0,
+        "aluno.x_calcular_media__mutmut_15": 0,
+        "aluno.x_calcular_media__mutmut_16": 1,
+        "aluno.x_calcular_media__mutmut_17": 1,
+        "aluno.x_calcular_media__mutmut_18": 1,
+        "aluno.x_calcular_media__mutmut_19": 1,
+        "aluno.x_calcular_media__mutmut_20": 1,
+        "aluno.x_calcular_media__mutmut_21": 1,
+        "aluno.x_calcular_media__mutmut_22": 1,
+        "aluno.x_calcular_media__mutmut_23": 1,
+        "aluno.x_calcular_media__mutmut_24": 1,
+        "aluno.x_calcular_media__mutmut_25": 1,
+        "aluno.x_calcular_media__mutmut_26": 1,
+        "aluno.x_calcular_media__mutmut_27": 1,
+        "aluno.x_calcular_media__mutmut_28": 1,
+        "aluno.x_calcular_media__mutmut_29": 1,
+        "aluno.x_calcular_media__mutmut_30": 1,
+        "aluno.x_calcular_media__mutmut_31": 1,
+        "aluno.x_calcular_media__mutmut_32": 1,
+        "aluno.x_calcular_media__mutmut_33": 0,
+        "aluno.x_calcular_media__mutmut_34": 0,
+        "aluno.x_calcular_media__mutmut_35": 0,
+        "aluno.x_calcular_media__mutmut_36": 0,
+        "aluno.x_calcular_media__mutmut_37": 1,
+        "aluno.x_calcular_media__mutmut_38": 1,
+        "aluno.x_calcular_media__mutmut_39": 1,
+        "aluno.x_calcular_media__mutmut_40": 1,
+        "aluno.x_calcular_media__mutmut_41": 1,
+        "aluno.x_calcular_media__mutmut_42": 1,
+        "aluno.x_normalizar_nome__mutmut_1": 1,
+        "aluno.x_normalizar_nome__mutmut_2": 1,
+        "aluno.x_normalizar_nome__mutmut_3": 1,
+        "aluno.x_normalizar_nome__mutmut_4": 1,
+        "aluno.x_normalizar_nome__mutmut_5": 1,
+        "aluno.x_normalizar_nome__mutmut_6": 1,
+        "aluno.x_normalizar_nome__mutmut_7": 1,
+        "aluno.x_normalizar_nome__mutmut_8": 1,
+        "aluno.x_normalizar_nome__mutmut_9": 1,
+        "aluno.x_normalizar_nome__mutmut_10": 1,
+        "aluno.x_normalizar_nome__mutmut_11": 1,
+        "aluno.x_normalizar_nome__mutmut_12": 1,
+        "aluno.x_normalizar_nome__mutmut_13": 1,
+        "aluno.x_normalizar_nome__mutmut_14": 1,
+        "aluno.x_normalizar_nome__mutmut_15": 1,
+        "aluno.x_normalizar_nome__mutmut_16": 0,
+        "aluno.x_validar_nota__mutmut_1": 1,
+        "aluno.x_validar_nota__mutmut_2": 0,
+        "aluno.x_validar_nota__mutmut_3": 0,
+        "aluno.x_validar_nota__mutmut_4": 0,
+        "aluno.x_validar_nota__mutmut_5": 0,
+        "aluno.x_validar_nota__mutmut_6": 1,
+        "aluno.x_validar_nota__mutmut_7": 1,
+        "aluno.x_validar_nota__mutmut_8": 1,
+        "aluno.x_validar_nota__mutmut_9": 0,
+        "aluno.x_validar_nota__mutmut_10": 1,
+        "aluno.x_validar_nota__mutmut_11": 1,
+        "aluno.x_validar_nota__mutmut_12": 0,
+        "aluno.x_validar_nota__mutmut_13": 1,
+        "aluno.x_validar_nota__mutmut_14": 0,
+        "aluno.x_validar_nota__mutmut_15": 0,
+        "aluno.x_validar_nota__mutmut_16": 0,
+        "aluno.x_validar_nota__mutmut_17": 0,
+        "aluno.x_validar_nota__mutmut_18": 1,
+        "aluno.x_validar_nota__mutmut_19": 1,
+        "aluno.x_validar_nota__mutmut_20": 0,
+        "aluno.x_validar_nota__mutmut_21": 1,
+        "aluno.x_validar_nota__mutmut_22": 1,
+        "aluno.x_validar_nota__mutmut_23": 1,
+        "aluno.x_validar_nota__mutmut_24": 1,
+        "aluno.x_validar_nota__mutmut_25": 1,
+        "aluno.x_validar_nota__mutmut_26": 1,
+        "aluno.x_validar_nota__mutmut_27": 1,
+        "aluno.x_validar_nota__mutmut_28": 0,
+        "aluno.x_validar_nota__mutmut_29": 0,
+        "aluno.x_validar_nota__mutmut_30": 0,
+        "aluno.x_validar_nota__mutmut_31": 0,
+        "aluno.x_validar_nota__mutmut_32": 1,
+        "aluno.x_validar_nota__mutmut_33": 1,
+        "aluno.x_validar_nota__mutmut_34": 1,
+        "aluno.x_validar_nota__mutmut_35": 1,
+        "aluno.x_validar_nota__mutmut_36": 1,
+        "aluno.x_validar_nota__mutmut_37": 1,
+        "aluno.x_validar_nota__mutmut_38": 0,
+        "aluno.x_validar_nota__mutmut_39": 0,
+        "aluno.x_validar_nota__mutmut_40": 0,
+        "aluno.x_validar_nota__mutmut_41": 0,
+        "aluno.x_validar_nome__mutmut_1": 1,
+        "aluno.x_validar_nome__mutmut_2": 0,
+        "aluno.x_validar_nome__mutmut_3": 0,
+        "aluno.x_validar_nome__mutmut_4": 0,
+        "aluno.x_validar_nome__mutmut_5": 0,
+        "aluno.x_validar_nome__mutmut_6": 1,
+        "aluno.x_validar_nome__mutmut_7": 0,
+        "aluno.x_validar_nome__mutmut_8": 0,
+        "aluno.x_validar_nome__mutmut_9": 0,
+        "aluno.x_validar_nome__mutmut_10": 0,
+        "aluno.x_validar_nome__mutmut_11": 0,
+        "aluno.x_validar_nome__mutmut_12": 0,
+        "aluno.x_validar_nome__mutmut_13": 0,
+        "aluno.x_validar_nome__mutmut_14": 0,
+        "aluno.x_validar_nome__mutmut_15": 1,
+        "aluno.x_validar_nome__mutmut_16": 1,
+        "aluno.x_validar_nome__mutmut_17": 0,
+        "aluno.x_validar_nome__mutmut_18": 0,
+        "aluno.x_validar_nome__mutmut_19": 0,
+        "aluno.x_validar_nome__mutmut_20": 0,
+        "aluno.x_verificar_situacao__mutmut_1": 1,
+        "aluno.x_verificar_situacao__mutmut_2": 1,
+        "aluno.x_verificar_situacao__mutmut_3": 1,
+        "aluno.x_verificar_situacao__mutmut_4": 1,
+        "aluno.x_verificar_situacao__mutmut_5": 1,
+        "aluno.x_verificar_situacao__mutmut_6": 1,
+        "aluno.x_verificar_situacao__mutmut_7": 1,
+        "aluno.x_verificar_situacao__mutmut_8": 1,
+        "aluno.x_verificar_situacao__mutmut_9": 1,
+        "aluno.x_verificar_situacao__mutmut_10": 1,
+        "aluno.x_verificar_situacao__mutmut_11": 1,
+        "aluno.x_verificar_situacao__mutmut_12": 1,
+        "aluno.x_verificar_situacao__mutmut_13": 1,
+        "aluno.x_verificar_situacao__mutmut_14": 1,
+        "aluno.x_verificar_situacao__mutmut_15": 1,
+        "aluno.x_verificar_situacao__mutmut_16": 1,
+        "aluno.x_verificar_situacao__mutmut_17": 1,
+        "aluno.x_verificar_situacao__mutmut_18": 1,
+        "aluno.x_verificar_situacao__mutmut_19": 1,
+        "aluno.x_verificar_situacao__mutmut_20": 1,
+        "aluno.x_verificar_situacao__mutmut_21": 1,
+        "aluno.x_gerar_boletim__mutmut_1": 1,
+        "aluno.x_gerar_boletim__mutmut_2": 1,
+        "aluno.x_gerar_boletim__mutmut_3": 1,
+        "aluno.x_gerar_boletim__mutmut_4": 1,
+        "aluno.x_gerar_boletim__mutmut_5": 1,
+        "aluno.x_gerar_boletim__mutmut_6": 1,
+        "aluno.x_gerar_boletim__mutmut_7": 1,
+        "aluno.x_gerar_boletim__mutmut_8": 1,
+        "aluno.x_gerar_boletim__mutmut_9": 1,
+        "aluno.x_gerar_boletim__mutmut_10": 1,
+        "aluno.x_gerar_boletim__mutmut_11": 1,
+        "aluno.x_gerar_boletim__mutmut_12": 1,
+        "aluno.x_gerar_boletim__mutmut_13": 1,
+        "aluno.x_gerar_boletim__mutmut_14": 1,
+        "aluno.x_gerar_boletim__mutmut_15": 1,
+        "aluno.x_gerar_boletim__mutmut_16": 1,
+        "aluno.x_gerar_boletim__mutmut_17": 1,
+        "aluno.x_gerar_boletim__mutmut_18": 1,
+        "aluno.x_gerar_boletim__mutmut_19": 1,
+        "aluno.x_gerar_boletim__mutmut_20": 1,
+        "aluno.x_gerar_boletim__mutmut_21": 1,
+        "aluno.x_gerar_boletim__mutmut_22": 1,
+        "aluno.x_gerar_boletim__mutmut_23": 1,
+        "aluno.x_gerar_boletim__mutmut_24": 1,
+        "aluno.x_gerar_boletim__mutmut_25": 1,
+        "aluno.x_gerar_boletim__mutmut_26": 1,
+        "aluno.x_gerar_boletim__mutmut_27": 1,
+        "aluno.x_gerar_boletim__mutmut_28": 1,
+        "aluno.x_gerar_boletim__mutmut_29": 1,
+        "aluno.x_gerar_boletim__mutmut_30": 1,
+        "aluno.x_gerar_boletim__mutmut_31": 1,
+        "aluno.x_adicionar_aluno__mutmut_1": 1,
+        "aluno.x_adicionar_aluno__mutmut_2": 1,
+        "aluno.x_adicionar_aluno__mutmut_3": 1,
+        "aluno.x_adicionar_aluno__mutmut_4": 1,
+        "aluno.x_adicionar_aluno__mutmut_5": 1,
+        "aluno.x_adicionar_aluno__mutmut_6": 1,
+        "aluno.x_adicionar_aluno__mutmut_7": 1,
+        "aluno.x_adicionar_aluno__mutmut_8": 1,
+        "aluno.x_adicionar_aluno__mutmut_9": 1,
+        "aluno.x_adicionar_aluno__mutmut_10": 0,
+        "aluno.x_adicionar_aluno__mutmut_11": 0,
+        "aluno.x_adicionar_aluno__mutmut_12": 0,
+        "aluno.x_adicionar_aluno__mutmut_13": 0,
+        "aluno.x_adicionar_aluno__mutmut_14": 1,
+        "aluno.x_adicionar_aluno__mutmut_15": 1,
+        "aluno.x_adicionar_aluno__mutmut_16": 1,
+        "aluno.x_adicionar_aluno__mutmut_17": 1,
+        "aluno.x_adicionar_aluno__mutmut_18": 1,
+        "aluno.x_adicionar_aluno__mutmut_19": 1,
+        "aluno.x_adicionar_aluno__mutmut_20": 1,
+        "aluno.x_adicionar_aluno__mutmut_21": 1,
+        "aluno.x_adicionar_aluno__mutmut_22": 1,
+        "aluno.x_adicionar_aluno__mutmut_23": 1,
+        "aluno.x_buscar_aluno__mutmut_1": 1,
+        "aluno.x_buscar_aluno__mutmut_2": 1,
+        "aluno.x_buscar_aluno__mutmut_3": 1,
+        "aluno.x_buscar_aluno__mutmut_4": 1,
+        "aluno.x_buscar_aluno__mutmut_5": 1,
+        "aluno.x_buscar_aluno__mutmut_6": 1,
+        "aluno.x_buscar_aluno__mutmut_7": 1,
+        "aluno.x_remover_aluno__mutmut_1": 1,
+        "aluno.x_remover_aluno__mutmut_2": 1,
+        "aluno.x_remover_aluno__mutmut_3": 1,
+        "aluno.x_remover_aluno__mutmut_4": 1,
+        "aluno.x_remover_aluno__mutmut_5": 1,
+        "aluno.x_remover_aluno__mutmut_6": 1,
+        "aluno.x_remover_aluno__mutmut_7": 1,
+        "aluno.x_remover_aluno__mutmut_8": 1,
+        "aluno.x_remover_aluno__mutmut_9": 0,
+        "aluno.x_remover_aluno__mutmut_10": 0,
+        "aluno.x_remover_aluno__mutmut_11": 0,
+        "aluno.x_remover_aluno__mutmut_12": 0,
+        "aluno.x_atualizar_notas__mutmut_1": 1,
+        "aluno.x_atualizar_notas__mutmut_2": 1,
+        "aluno.x_atualizar_notas__mutmut_3": 1,
+        "aluno.x_atualizar_notas__mutmut_4": 1,
+        "aluno.x_atualizar_notas__mutmut_5": 1,
+        "aluno.x_atualizar_notas__mutmut_6": 1,
+        "aluno.x_atualizar_notas__mutmut_7": 1,
+        "aluno.x_atualizar_notas__mutmut_8": 1,
+        "aluno.x_atualizar_notas__mutmut_9": 1,
+        "aluno.x_atualizar_notas__mutmut_10": 1,
+        "aluno.x_atualizar_notas__mutmut_11": 1,
+        "aluno.x_atualizar_notas__mutmut_12": 1,
+        "aluno.x_atualizar_notas__mutmut_13": 1,
+        "aluno.x_atualizar_notas__mutmut_14": 1,
+        "aluno.x_atualizar_notas__mutmut_15": 1,
+        "aluno.x_atualizar_notas__mutmut_16": 0,
+        "aluno.x_atualizar_notas__mutmut_17": 0,
+        "aluno.x_atualizar_notas__mutmut_18": 1,
+        "aluno.x_atualizar_notas__mutmut_19": 1,
+        "aluno.x_atualizar_notas__mutmut_20": 1,
+        "aluno.x_atualizar_notas__mutmut_21": 1,
+        "aluno.x_atualizar_notas__mutmut_22": 1,
+        "aluno.x_atualizar_notas__mutmut_23": 1,
+        "aluno.x_atualizar_notas__mutmut_24": 1,
+        "aluno.x_atualizar_notas__mutmut_25": 1,
+        "aluno.x_atualizar_notas__mutmut_26": 1,
+        "aluno.x_atualizar_notas__mutmut_27": 1,
+        "aluno.x_atualizar_notas__mutmut_28": 1,
+        "aluno.x_atualizar_notas__mutmut_29": 1,
+        "aluno.x_atualizar_notas__mutmut_30": 1,
+        "aluno.x_atualizar_notas__mutmut_31": 1,
+        "aluno.x_atualizar_notas__mutmut_32": 1,
+        "aluno.x_atualizar_notas__mutmut_33": 1,
+        "aluno.x_atualizar_notas__mutmut_34": 1,
+        "aluno.x_atualizar_notas__mutmut_35": 1,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_1": 1,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_2": 1,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_3": 1,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_4": 1,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_5": 1,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_6": 1,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_7": 1,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_8": 1,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_9": 1,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_10": 1,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_11": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_1": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_2": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_3": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_4": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_5": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_6": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_7": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_8": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_9": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_10": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_11": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_12": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_13": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_14": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_15": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_16": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_17": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_18": 1,
+        "aluno.x_contar_situacoes_da_turma__mutmut_19": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_1": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_2": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_3": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_4": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_5": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_6": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_7": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_8": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_9": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_10": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_11": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_12": 0,
+        "aluno.x_melhores_alunos_da_turma__mutmut_13": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_14": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_15": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_16": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_17": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_18": 1,
+        "aluno.x_melhores_alunos_da_turma__mutmut_19": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_1": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_2": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_3": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_4": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_5": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_6": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_7": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_8": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_9": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_10": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_11": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_12": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_13": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_14": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_15": 1,
+        "aluno.x_ordenar_alunos_por_media__mutmut_16": 1,
+        "aluno.x_buscar_aluno_por_media__mutmut_1": 1,
+        "aluno.x_buscar_aluno_por_media__mutmut_2": 1,
+        "aluno.x_buscar_aluno_por_media__mutmut_3": 1,
+        "aluno.x_buscar_aluno_por_media__mutmut_4": 1,
+        "aluno.x_buscar_aluno_por_media__mutmut_5": 1,
+        "aluno.x_buscar_aluno_por_media__mutmut_6": 1,
+        "aluno.x_buscar_aluno_por_media__mutmut_7": 1,
+        "aluno.x_buscar_aluno_por_media__mutmut_8": 1,
+        "aluno.x_buscar_aluno_por_media__mutmut_9": 1,
+        "aluno.x_buscar_aluno_por_media__mutmut_10": 1,
+        "aluno.x_buscar_aluno_por_media__mutmut_11": 1,
+        "aluno.x_buscar_aluno_por_media__mutmut_12": 1,
+        "aluno.x_buscar_aluno_por_media__mutmut_13": 1,
+        "aluno.x_buscar_aluno_por_media__mutmut_14": 0,
+        "aluno.x_buscar_aluno_por_media__mutmut_15": 1
+    },
+    "hash_by_function_name": {
+        "x_calcular_media": "8e1d7dab5c02",
+        "x_normalizar_nome": "9e44ad70254c",
+        "x_validar_nota": "9e36025f3366",
+        "x_validar_nome": "8cac41ba05ed",
+        "x_verificar_situacao": "ef34081ae25a",
+        "x_gerar_boletim": "dd51db4bfc13",
+        "x_adicionar_aluno": "cc20df73788f",
+        "x_buscar_aluno": "140e2936fa1e",
+        "x_remover_aluno": "b0867f44090c",
+        "x_atualizar_notas": "5699cd666416",
+        "x_calcular_media_geral_da_turma": "fb21c42030b7",
+        "x_contar_situacoes_da_turma": "d64569d5aa45",
+        "x_melhores_alunos_da_turma": "87876c934511",
+        "x_ordenar_alunos_por_media": "2c9c68438cf5",
+        "x_buscar_aluno_por_media": "ec7e0d54ae33"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {
+        "aluno.x_calcular_media_geral_da_turma__mutmut_3": 0.096852,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_2": 0.114266,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_1": 0.127176,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_4": 0.128189,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_5": 0.132025,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_6": 0.132202,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_7": 0.137475,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_8": 0.140793,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_9": 0.141466,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_10": 0.146117,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_11": 0.149593,
+        "aluno.x_remover_aluno__mutmut_1": 0.146249,
+        "aluno.x_remover_aluno__mutmut_2": 0.106356,
+        "aluno.x_remover_aluno__mutmut_3": 0.106161,
+        "aluno.x_remover_aluno__mutmut_4": 0.103457,
+        "aluno.x_remover_aluno__mutmut_5": 0.106205,
+        "aluno.x_remover_aluno__mutmut_6": 0.12235,
+        "aluno.x_remover_aluno__mutmut_7": 0.122109,
+        "aluno.x_remover_aluno__mutmut_8": 0.120122,
+        "aluno.x_remover_aluno__mutmut_9": 0.119107,
+        "aluno.x_remover_aluno__mutmut_10": 0.117099,
+        "aluno.x_remover_aluno__mutmut_11": 0.118095,
+        "aluno.x_remover_aluno__mutmut_12": 0.118578,
+        "aluno.x_melhores_alunos_da_turma__mutmut_1": 0.118895,
+        "aluno.x_melhores_alunos_da_turma__mutmut_2": 0.118836,
+        "aluno.x_melhores_alunos_da_turma__mutmut_3": 0.120614,
+        "aluno.x_melhores_alunos_da_turma__mutmut_4": 0.126597,
+        "aluno.x_melhores_alunos_da_turma__mutmut_5": 0.122649,
+        "aluno.x_melhores_alunos_da_turma__mutmut_6": 0.12808,
+        "aluno.x_melhores_alunos_da_turma__mutmut_7": 0.136758,
+        "aluno.x_melhores_alunos_da_turma__mutmut_8": 0.13699,
+        "aluno.x_melhores_alunos_da_turma__mutmut_9": 0.137366,
+        "aluno.x_melhores_alunos_da_turma__mutmut_10": 0.140024,
+        "aluno.x_melhores_alunos_da_turma__mutmut_11": 0.142937,
+        "aluno.x_melhores_alunos_da_turma__mutmut_12": 0.142183,
+        "aluno.x_melhores_alunos_da_turma__mutmut_13": 0.144174,
+        "aluno.x_melhores_alunos_da_turma__mutmut_14": 0.143098,
+        "aluno.x_melhores_alunos_da_turma__mutmut_15": 0.136712,
+        "aluno.x_melhores_alunos_da_turma__mutmut_16": 0.127324,
+        "aluno.x_melhores_alunos_da_turma__mutmut_17": 0.126923,
+        "aluno.x_melhores_alunos_da_turma__mutmut_18": 0.1201,
+        "aluno.x_melhores_alunos_da_turma__mutmut_19": 0.124181,
+        "aluno.x_contar_situacoes_da_turma__mutmut_1": 0.13129,
+        "aluno.x_contar_situacoes_da_turma__mutmut_2": 0.150198,
+        "aluno.x_contar_situacoes_da_turma__mutmut_3": 0.154252,
+        "aluno.x_contar_situacoes_da_turma__mutmut_4": 0.160826,
+        "aluno.x_contar_situacoes_da_turma__mutmut_5": 0.160265,
+        "aluno.x_contar_situacoes_da_turma__mutmut_6": 0.157831,
+        "aluno.x_contar_situacoes_da_turma__mutmut_7": 0.156815,
+        "aluno.x_contar_situacoes_da_turma__mutmut_8": 0.158457,
+        "aluno.x_contar_situacoes_da_turma__mutmut_9": 0.154587,
+        "aluno.x_contar_situacoes_da_turma__mutmut_10": 0.155339,
+        "aluno.x_contar_situacoes_da_turma__mutmut_11": 0.151776,
+        "aluno.x_contar_situacoes_da_turma__mutmut_12": 0.143416,
+        "aluno.x_contar_situacoes_da_turma__mutmut_13": 0.120517,
+        "aluno.x_contar_situacoes_da_turma__mutmut_14": 0.116984,
+        "aluno.x_contar_situacoes_da_turma__mutmut_15": 0.111802,
+        "aluno.x_contar_situacoes_da_turma__mutmut_16": 0.109999,
+        "aluno.x_contar_situacoes_da_turma__mutmut_17": 0.111796,
+        "aluno.x_contar_situacoes_da_turma__mutmut_18": 0.111757,
+        "aluno.x_contar_situacoes_da_turma__mutmut_19": 0.114799,
+        "aluno.x_atualizar_notas__mutmut_1": 0.122679,
+        "aluno.x_atualizar_notas__mutmut_2": 0.126236,
+        "aluno.x_atualizar_notas__mutmut_3": 0.131328,
+        "aluno.x_atualizar_notas__mutmut_4": 0.138074,
+        "aluno.x_atualizar_notas__mutmut_5": 0.142303,
+        "aluno.x_atualizar_notas__mutmut_6": 0.141793,
+        "aluno.x_atualizar_notas__mutmut_7": 0.14939,
+        "aluno.x_atualizar_notas__mutmut_8": 0.150168,
+        "aluno.x_atualizar_notas__mutmut_9": 0.154591,
+        "aluno.x_atualizar_notas__mutmut_10": 0.162124,
+        "aluno.x_atualizar_notas__mutmut_11": 0.164265,
+        "aluno.x_atualizar_notas__mutmut_12": 0.162228,
+        "aluno.x_atualizar_notas__mutmut_13": 0.166989,
+        "aluno.x_atualizar_notas__mutmut_14": 0.166528,
+        "aluno.x_atualizar_notas__mutmut_15": 0.175371,
+        "aluno.x_atualizar_notas__mutmut_16": 0.170446,
+        "aluno.x_atualizar_notas__mutmut_17": 0.167096,
+        "aluno.x_atualizar_notas__mutmut_18": 0.161154,
+        "aluno.x_atualizar_notas__mutmut_19": 0.188116,
+        "aluno.x_atualizar_notas__mutmut_20": 0.194038,
+        "aluno.x_atualizar_notas__mutmut_21": 0.198808,
+        "aluno.x_atualizar_notas__mutmut_22": 0.374996,
+        "aluno.x_atualizar_notas__mutmut_25": 0.340984,
+        "aluno.x_atualizar_notas__mutmut_29": 0.302623,
+        "aluno.x_atualizar_notas__mutmut_23": 0.40281,
+        "aluno.x_atualizar_notas__mutmut_24": 0.393236,
+        "aluno.x_atualizar_notas__mutmut_26": 0.362132,
+        "aluno.x_atualizar_notas__mutmut_27": 0.361552,
+        "aluno.x_atualizar_notas__mutmut_28": 0.361123,
+        "aluno.x_atualizar_notas__mutmut_30": 0.324609,
+        "aluno.x_atualizar_notas__mutmut_31": 0.324003,
+        "aluno.x_atualizar_notas__mutmut_32": 0.302213,
+        "aluno.x_atualizar_notas__mutmut_33": 0.126737,
+        "aluno.x_atualizar_notas__mutmut_34": 0.11559,
+        "aluno.x_atualizar_notas__mutmut_35": 0.11231,
+        "aluno.x_ordenar_alunos_por_media__mutmut_1": 0.11001,
+        "aluno.x_ordenar_alunos_por_media__mutmut_2": 0.109167,
+        "aluno.x_ordenar_alunos_por_media__mutmut_3": 0.10853,
+        "aluno.x_ordenar_alunos_por_media__mutmut_4": 0.109876,
+        "aluno.x_ordenar_alunos_por_media__mutmut_5": 0.109871,
+        "aluno.x_ordenar_alunos_por_media__mutmut_6": 0.107144,
+        "aluno.x_ordenar_alunos_por_media__mutmut_7": 0.110476,
+        "aluno.x_ordenar_alunos_por_media__mutmut_8": 0.109971,
+        "aluno.x_ordenar_alunos_por_media__mutmut_9": 0.111381,
+        "aluno.x_ordenar_alunos_por_media__mutmut_10": 0.112213,
+        "aluno.x_ordenar_alunos_por_media__mutmut_11": 0.111951,
+        "aluno.x_ordenar_alunos_por_media__mutmut_12": 0.11148,
+        "aluno.x_ordenar_alunos_por_media__mutmut_13": 0.110999,
+        "aluno.x_ordenar_alunos_por_media__mutmut_14": 0.111749,
+        "aluno.x_ordenar_alunos_por_media__mutmut_15": 0.112721,
+        "aluno.x_ordenar_alunos_por_media__mutmut_16": 0.121709,
+        "aluno.x_buscar_aluno_por_media__mutmut_1": 0.128406,
+        "aluno.x_buscar_aluno_por_media__mutmut_2": 0.122621,
+        "aluno.x_buscar_aluno_por_media__mutmut_3": 0.123672,
+        "aluno.x_buscar_aluno_por_media__mutmut_4": 0.121981,
+        "aluno.x_buscar_aluno_por_media__mutmut_5": 0.123435,
+        "aluno.x_buscar_aluno_por_media__mutmut_6": 0.118759,
+        "aluno.x_buscar_aluno_por_media__mutmut_7": 0.121237,
+        "aluno.x_buscar_aluno_por_media__mutmut_8": 0.120433,
+        "aluno.x_buscar_aluno_por_media__mutmut_9": 0.120825,
+        "aluno.x_buscar_aluno_por_media__mutmut_10": 0.116235,
+        "aluno.x_buscar_aluno_por_media__mutmut_11": 0.117083,
+        "aluno.x_buscar_aluno_por_media__mutmut_12": 0.127027,
+        "aluno.x_buscar_aluno_por_media__mutmut_13": 0.122965,
+        "aluno.x_buscar_aluno_por_media__mutmut_14": 0.122791,
+        "aluno.x_buscar_aluno_por_media__mutmut_15": 0.122644,
+        "aluno.x_normalizar_nome__mutmut_3": 0.100867,
+        "aluno.x_normalizar_nome__mutmut_1": 0.126928,
+        "aluno.x_normalizar_nome__mutmut_2": 0.128836,
+        "aluno.x_normalizar_nome__mutmut_4": 0.122255,
+        "aluno.x_normalizar_nome__mutmut_8": 0.098504,
+        "aluno.x_normalizar_nome__mutmut_5": 0.137327,
+        "aluno.x_normalizar_nome__mutmut_6": 0.140922,
+        "aluno.x_normalizar_nome__mutmut_7": 0.145089,
+        "aluno.x_normalizar_nome__mutmut_9": 0.138927,
+        "aluno.x_normalizar_nome__mutmut_10": 0.140254,
+        "aluno.x_normalizar_nome__mutmut_11": 0.131017,
+        "aluno.x_normalizar_nome__mutmut_12": 0.121936,
+        "aluno.x_normalizar_nome__mutmut_13": 0.121279,
+        "aluno.x_normalizar_nome__mutmut_14": 0.12087,
+        "aluno.x_normalizar_nome__mutmut_15": 0.123376,
+        "aluno.x_buscar_aluno__mutmut_1": 0.129332,
+        "aluno.x_buscar_aluno__mutmut_2": 0.14762,
+        "aluno.x_normalizar_nome__mutmut_16": 0.20162,
+        "aluno.x_buscar_aluno__mutmut_3": 0.176941,
+        "aluno.x_buscar_aluno__mutmut_4": 0.18062,
+        "aluno.x_buscar_aluno__mutmut_5": 0.184982,
+        "aluno.x_buscar_aluno__mutmut_6": 0.187848,
+        "aluno.x_buscar_aluno__mutmut_7": 0.190121,
+        "aluno.x_adicionar_aluno__mutmut_1": 0.194497,
+        "aluno.x_adicionar_aluno__mutmut_2": 0.196841,
+        "aluno.x_adicionar_aluno__mutmut_3": 0.193324,
+        "aluno.x_adicionar_aluno__mutmut_4": 0.189753,
+        "aluno.x_adicionar_aluno__mutmut_5": 0.158601,
+        "aluno.x_adicionar_aluno__mutmut_6": 0.144243,
+        "aluno.x_adicionar_aluno__mutmut_7": 0.147179,
+        "aluno.x_adicionar_aluno__mutmut_8": 0.144968,
+        "aluno.x_adicionar_aluno__mutmut_9": 0.141531,
+        "aluno.x_adicionar_aluno__mutmut_10": 0.159198,
+        "aluno.x_adicionar_aluno__mutmut_14": 0.128743,
+        "aluno.x_adicionar_aluno__mutmut_16": 0.116484,
+        "aluno.x_adicionar_aluno__mutmut_11": 0.196907,
+        "aluno.x_adicionar_aluno__mutmut_12": 0.193917,
+        "aluno.x_adicionar_aluno__mutmut_13": 0.190934,
+        "aluno.x_adicionar_aluno__mutmut_15": 0.177563,
+        "aluno.x_adicionar_aluno__mutmut_17": 0.164095,
+        "aluno.x_adicionar_aluno__mutmut_18": 0.163477,
+        "aluno.x_adicionar_aluno__mutmut_19": 0.163162,
+        "aluno.x_adicionar_aluno__mutmut_20": 0.163367,
+        "aluno.x_adicionar_aluno__mutmut_21": 0.165337,
+        "aluno.x_adicionar_aluno__mutmut_22": 0.153507,
+        "aluno.x_adicionar_aluno__mutmut_23": 0.146099,
+        "aluno.x_gerar_boletim__mutmut_1": 0.145411,
+        "aluno.x_gerar_boletim__mutmut_2": 0.14304,
+        "aluno.x_gerar_boletim__mutmut_3": 0.141181,
+        "aluno.x_gerar_boletim__mutmut_4": 0.138488,
+        "aluno.x_gerar_boletim__mutmut_5": 0.153685,
+        "aluno.x_gerar_boletim__mutmut_6": 0.152951,
+        "aluno.x_gerar_boletim__mutmut_7": 0.154785,
+        "aluno.x_gerar_boletim__mutmut_8": 0.1519,
+        "aluno.x_gerar_boletim__mutmut_9": 0.14723,
+        "aluno.x_gerar_boletim__mutmut_10": 0.145107,
+        "aluno.x_gerar_boletim__mutmut_11": 0.144174,
+        "aluno.x_gerar_boletim__mutmut_12": 0.143051,
+        "aluno.x_gerar_boletim__mutmut_13": 0.145728,
+        "aluno.x_gerar_boletim__mutmut_14": 0.146775,
+        "aluno.x_gerar_boletim__mutmut_15": 0.146407,
+        "aluno.x_gerar_boletim__mutmut_16": 0.131324,
+        "aluno.x_gerar_boletim__mutmut_17": 0.12737,
+        "aluno.x_gerar_boletim__mutmut_18": 0.125914,
+        "aluno.x_gerar_boletim__mutmut_19": 0.126261,
+        "aluno.x_gerar_boletim__mutmut_20": 0.127864,
+        "aluno.x_gerar_boletim__mutmut_21": 0.127069,
+        "aluno.x_gerar_boletim__mutmut_22": 0.124184,
+        "aluno.x_gerar_boletim__mutmut_23": 0.127694,
+        "aluno.x_gerar_boletim__mutmut_24": 0.12458,
+        "aluno.x_gerar_boletim__mutmut_25": 0.122197,
+        "aluno.x_gerar_boletim__mutmut_26": 0.122555,
+        "aluno.x_gerar_boletim__mutmut_27": 0.121662,
+        "aluno.x_gerar_boletim__mutmut_28": 0.135971,
+        "aluno.x_gerar_boletim__mutmut_29": 0.135353,
+        "aluno.x_gerar_boletim__mutmut_30": 0.134216,
+        "aluno.x_gerar_boletim__mutmut_31": 0.140663,
+        "aluno.x_validar_nome__mutmut_1": 0.142072,
+        "aluno.x_validar_nome__mutmut_6": 0.119406,
+        "aluno.x_validar_nome__mutmut_2": 0.185219,
+        "aluno.x_validar_nome__mutmut_3": 0.185089,
+        "aluno.x_validar_nome__mutmut_5": 0.179741,
+        "aluno.x_validar_nome__mutmut_4": 0.209825,
+        "aluno.x_validar_nome__mutmut_7": 0.227101,
+        "aluno.x_validar_nome__mutmut_9": 0.202881,
+        "aluno.x_validar_nome__mutmut_8": 0.226239,
+        "aluno.x_validar_nome__mutmut_10": 0.215213,
+        "aluno.x_validar_nome__mutmut_11": 0.209861,
+        "aluno.x_validar_nome__mutmut_12": 0.20362,
+        "aluno.x_validar_nome__mutmut_13": 0.196846,
+        "aluno.x_validar_nome__mutmut_15": 0.15667,
+        "aluno.x_validar_nome__mutmut_16": 0.151792,
+        "aluno.x_validar_nome__mutmut_14": 0.197764,
+        "aluno.x_validar_nome__mutmut_17": 0.156042,
+        "aluno.x_verificar_situacao__mutmut_1": 0.119455,
+        "aluno.x_verificar_situacao__mutmut_2": 0.117916,
+        "aluno.x_validar_nome__mutmut_18": 0.197644,
+        "aluno.x_validar_nome__mutmut_19": 0.17317,
+        "aluno.x_validar_nome__mutmut_20": 0.182209,
+        "aluno.x_verificar_situacao__mutmut_3": 0.162865,
+        "aluno.x_verificar_situacao__mutmut_4": 0.162919,
+        "aluno.x_verificar_situacao__mutmut_5": 0.169847,
+        "aluno.x_verificar_situacao__mutmut_6": 0.172759,
+        "aluno.x_verificar_situacao__mutmut_7": 0.171289,
+        "aluno.x_verificar_situacao__mutmut_8": 0.176424,
+        "aluno.x_verificar_situacao__mutmut_9": 0.207351,
+        "aluno.x_verificar_situacao__mutmut_10": 0.190523,
+        "aluno.x_verificar_situacao__mutmut_11": 0.198176,
+        "aluno.x_verificar_situacao__mutmut_13": 0.196173,
+        "aluno.x_verificar_situacao__mutmut_12": 0.236304,
+        "aluno.x_verificar_situacao__mutmut_14": 0.221704,
+        "aluno.x_verificar_situacao__mutmut_15": 0.228038,
+        "aluno.x_verificar_situacao__mutmut_16": 0.22845,
+        "aluno.x_verificar_situacao__mutmut_17": 0.230397,
+        "aluno.x_verificar_situacao__mutmut_18": 0.228019,
+        "aluno.x_verificar_situacao__mutmut_19": 0.226827,
+        "aluno.x_verificar_situacao__mutmut_20": 0.202653,
+        "aluno.x_verificar_situacao__mutmut_21": 0.192633,
+        "aluno.x_calcular_media__mutmut_3": 0.140055,
+        "aluno.x_calcular_media__mutmut_1": 0.204509,
+        "aluno.x_calcular_media__mutmut_4": 0.146056,
+        "aluno.x_calcular_media__mutmut_2": 0.194912,
+        "aluno.x_calcular_media__mutmut_5": 0.149058,
+        "aluno.x_calcular_media__mutmut_6": 0.142334,
+        "aluno.x_calcular_media__mutmut_9": 0.143368,
+        "aluno.x_calcular_media__mutmut_8": 0.168357,
+        "aluno.x_calcular_media__mutmut_10": 0.148314,
+        "aluno.x_calcular_media__mutmut_7": 0.219309,
+        "aluno.x_calcular_media__mutmut_11": 0.176792,
+        "aluno.x_calcular_media__mutmut_16": 0.136485,
+        "aluno.x_calcular_media__mutmut_17": 0.137204,
+        "aluno.x_calcular_media__mutmut_18": 0.138403,
+        "aluno.x_calcular_media__mutmut_15": 0.189369,
+        "aluno.x_calcular_media__mutmut_12": 0.243632,
+        "aluno.x_calcular_media__mutmut_13": 0.242205,
+        "aluno.x_calcular_media__mutmut_14": 0.244001,
+        "aluno.x_calcular_media__mutmut_19": 0.171906,
+        "aluno.x_calcular_media__mutmut_20": 0.171688,
+        "aluno.x_calcular_media__mutmut_21": 0.159401,
+        "aluno.x_calcular_media__mutmut_22": 0.150769,
+        "aluno.x_calcular_media__mutmut_23": 0.15214,
+        "aluno.x_calcular_media__mutmut_24": 0.159554,
+        "aluno.x_calcular_media__mutmut_25": 0.16203,
+        "aluno.x_calcular_media__mutmut_26": 0.171849,
+        "aluno.x_calcular_media__mutmut_27": 0.171551,
+        "aluno.x_calcular_media__mutmut_28": 0.165983,
+        "aluno.x_calcular_media__mutmut_29": 0.16316,
+        "aluno.x_calcular_media__mutmut_30": 0.163339,
+        "aluno.x_calcular_media__mutmut_31": 0.168424,
+        "aluno.x_calcular_media__mutmut_32": 0.173566,
+        "aluno.x_calcular_media__mutmut_33": 0.247823,
+        "aluno.x_calcular_media__mutmut_37": 0.195305,
+        "aluno.x_calcular_media__mutmut_34": 0.270928,
+        "aluno.x_calcular_media__mutmut_35": 0.26043,
+        "aluno.x_calcular_media__mutmut_36": 0.256834,
+        "aluno.x_calcular_media__mutmut_38": 0.227133,
+        "aluno.x_calcular_media__mutmut_39": 0.222538,
+        "aluno.x_calcular_media__mutmut_40": 0.221249,
+        "aluno.x_calcular_media__mutmut_41": 0.218588,
+        "aluno.x_calcular_media__mutmut_42": 0.215346,
+        "aluno.x_validar_nota__mutmut_1": 0.209711,
+        "aluno.x_validar_nota__mutmut_2": 0.23051,
+        "aluno.x_validar_nota__mutmut_6": 0.126644,
+        "aluno.x_validar_nota__mutmut_3": 0.185483,
+        "aluno.x_validar_nota__mutmut_7": 0.149997,
+        "aluno.x_validar_nota__mutmut_5": 0.200808,
+        "aluno.x_validar_nota__mutmut_4": 0.222482,
+        "aluno.x_validar_nota__mutmut_8": 0.192979,
+        "aluno.x_validar_nota__mutmut_10": 0.187146,
+        "aluno.x_validar_nota__mutmut_11": 0.195109,
+        "aluno.x_validar_nota__mutmut_9": 0.238124,
+        "aluno.x_validar_nota__mutmut_13": 0.212011,
+        "aluno.x_validar_nota__mutmut_12": 0.245944,
+        "aluno.x_validar_nota__mutmut_14": 0.109196,
+        "aluno.x_validar_nota__mutmut_15": 0.243926,
+        "aluno.x_validar_nota__mutmut_16": 0.24769,
+        "aluno.x_validar_nota__mutmut_18": 0.221485,
+        "aluno.x_validar_nota__mutmut_17": 0.25696,
+        "aluno.x_validar_nota__mutmut_19": 0.242537,
+        "aluno.x_validar_nota__mutmut_21": 0.223541,
+        "aluno.x_validar_nota__mutmut_22": 0.215535,
+        "aluno.x_validar_nota__mutmut_20": 0.263573,
+        "aluno.x_validar_nota__mutmut_23": 0.224875,
+        "aluno.x_validar_nota__mutmut_24": 0.209398,
+        "aluno.x_validar_nota__mutmut_25": 0.215991,
+        "aluno.x_validar_nota__mutmut_26": 0.173504,
+        "aluno.x_validar_nota__mutmut_27": 0.167796,
+        "aluno.x_validar_nota__mutmut_32": 0.132465,
+        "aluno.x_validar_nota__mutmut_28": 0.213746,
+        "aluno.x_validar_nota__mutmut_29": 0.210675,
+        "aluno.x_validar_nota__mutmut_33": 0.164496,
+        "aluno.x_validar_nota__mutmut_34": 0.162707,
+        "aluno.x_validar_nota__mutmut_30": 0.219976,
+        "aluno.x_validar_nota__mutmut_31": 0.215316,
+        "aluno.x_validar_nota__mutmut_35": 0.170565,
+        "aluno.x_validar_nota__mutmut_37": 0.140288,
+        "aluno.x_validar_nota__mutmut_36": 0.166802,
+        "aluno.x_validar_nota__mutmut_38": 0.173315,
+        "aluno.x_validar_nota__mutmut_39": 0.174765,
+        "aluno.x_validar_nota__mutmut_40": 0.161687,
+        "aluno.x_validar_nota__mutmut_41": 0.150553
+    },
+    "estimated_durations_by_key": {
+        "aluno.x_calcular_media_geral_da_turma__mutmut_1": 0.0006404629998542077,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_2": 0.0006404629998542077,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_3": 0.0006404629998542077,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_4": 0.0006404629998542077,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_5": 0.0006404629998542077,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_6": 0.0006404629998542077,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_7": 0.0006404629998542077,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_8": 0.0006404629998542077,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_9": 0.0006404629998542077,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_10": 0.0006404629998542077,
+        "aluno.x_calcular_media_geral_da_turma__mutmut_11": 0.0006404629998542077,
+        "aluno.x_remover_aluno__mutmut_1": 0.0008928600000217557,
+        "aluno.x_remover_aluno__mutmut_2": 0.0008928600000217557,
+        "aluno.x_remover_aluno__mutmut_3": 0.0008928600000217557,
+        "aluno.x_remover_aluno__mutmut_4": 0.0008928600000217557,
+        "aluno.x_remover_aluno__mutmut_5": 0.0008928600000217557,
+        "aluno.x_remover_aluno__mutmut_6": 0.0008928600000217557,
+        "aluno.x_remover_aluno__mutmut_7": 0.0008928600000217557,
+        "aluno.x_remover_aluno__mutmut_8": 0.0008928600000217557,
+        "aluno.x_remover_aluno__mutmut_9": 0.0008928600000217557,
+        "aluno.x_remover_aluno__mutmut_10": 0.0008928600000217557,
+        "aluno.x_remover_aluno__mutmut_11": 0.0008928600000217557,
+        "aluno.x_remover_aluno__mutmut_12": 0.0008928600000217557,
+        "aluno.x_melhores_alunos_da_turma__mutmut_1": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_2": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_3": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_4": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_5": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_6": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_7": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_8": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_9": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_10": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_11": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_12": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_13": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_14": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_15": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_16": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_17": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_18": 0.000978916999656576,
+        "aluno.x_melhores_alunos_da_turma__mutmut_19": 0.000978916999656576,
+        "aluno.x_contar_situacoes_da_turma__mutmut_1": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_2": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_3": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_4": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_5": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_6": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_7": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_8": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_9": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_10": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_11": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_12": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_13": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_14": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_15": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_16": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_17": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_18": 0.0009935140001289255,
+        "aluno.x_contar_situacoes_da_turma__mutmut_19": 0.0009935140001289255,
+        "aluno.x_atualizar_notas__mutmut_1": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_2": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_3": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_4": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_5": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_6": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_7": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_8": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_9": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_10": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_11": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_12": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_13": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_14": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_15": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_16": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_17": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_18": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_19": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_20": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_21": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_22": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_23": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_24": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_25": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_26": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_27": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_28": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_29": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_30": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_31": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_32": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_33": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_34": 0.0012895549998575007,
+        "aluno.x_atualizar_notas__mutmut_35": 0.0012895549998575007,
+        "aluno.x_ordenar_alunos_por_media__mutmut_1": 0.0014349409996157192,
+        "aluno.x_ordenar_alunos_por_media__mutmut_2": 0.0014349409996157192,
+        "aluno.x_ordenar_alunos_por_media__mutmut_3": 0.0014349409996157192,
+        "aluno.x_ordenar_alunos_por_media__mutmut_4": 0.0014349409996157192,
+        "aluno.x_ordenar_alunos_por_media__mutmut_5": 0.0014349409996157192,
+        "aluno.x_ordenar_alunos_por_media__mutmut_6": 0.0014349409996157192,
+        "aluno.x_ordenar_alunos_por_media__mutmut_7": 0.0014349409996157192,
+        "aluno.x_ordenar_alunos_por_media__mutmut_8": 0.0014349409996157192,
+        "aluno.x_ordenar_alunos_por_media__mutmut_9": 0.0014349409996157192,
+        "aluno.x_ordenar_alunos_por_media__mutmut_10": 0.0014349409996157192,
+        "aluno.x_ordenar_alunos_por_media__mutmut_11": 0.0014349409996157192,
+        "aluno.x_ordenar_alunos_por_media__mutmut_12": 0.0014349409996157192,
+        "aluno.x_ordenar_alunos_por_media__mutmut_13": 0.0014349409996157192,
+        "aluno.x_ordenar_alunos_por_media__mutmut_14": 0.0014349409996157192,
+        "aluno.x_ordenar_alunos_por_media__mutmut_15": 0.0014349409996157192,
+        "aluno.x_ordenar_alunos_por_media__mutmut_16": 0.0014349409996157192,
+        "aluno.x_buscar_aluno_por_media__mutmut_1": 0.002534987999979421,
+        "aluno.x_buscar_aluno_por_media__mutmut_2": 0.002534987999979421,
+        "aluno.x_buscar_aluno_por_media__mutmut_3": 0.002534987999979421,
+        "aluno.x_buscar_aluno_por_media__mutmut_4": 0.002534987999979421,
+        "aluno.x_buscar_aluno_por_media__mutmut_5": 0.002534987999979421,
+        "aluno.x_buscar_aluno_por_media__mutmut_6": 0.002534987999979421,
+        "aluno.x_buscar_aluno_por_media__mutmut_7": 0.002534987999979421,
+        "aluno.x_buscar_aluno_por_media__mutmut_8": 0.002534987999979421,
+        "aluno.x_buscar_aluno_por_media__mutmut_9": 0.002534987999979421,
+        "aluno.x_buscar_aluno_por_media__mutmut_10": 0.002534987999979421,
+        "aluno.x_buscar_aluno_por_media__mutmut_11": 0.002534987999979421,
+        "aluno.x_buscar_aluno_por_media__mutmut_12": 0.002534987999979421,
+        "aluno.x_buscar_aluno_por_media__mutmut_13": 0.002534987999979421,
+        "aluno.x_buscar_aluno_por_media__mutmut_14": 0.002534987999979421,
+        "aluno.x_buscar_aluno_por_media__mutmut_15": 0.002534987999979421,
+        "aluno.x_normalizar_nome__mutmut_1": 0.013808687998789537,
+        "aluno.x_normalizar_nome__mutmut_2": 0.013808687998789537,
+        "aluno.x_normalizar_nome__mutmut_3": 0.013808687998789537,
+        "aluno.x_normalizar_nome__mutmut_4": 0.013808687998789537,
+        "aluno.x_normalizar_nome__mutmut_5": 0.013808687998789537,
+        "aluno.x_normalizar_nome__mutmut_6": 0.013808687998789537,
+        "aluno.x_normalizar_nome__mutmut_7": 0.013808687998789537,
+        "aluno.x_normalizar_nome__mutmut_8": 0.013808687998789537,
+        "aluno.x_normalizar_nome__mutmut_9": 0.013808687998789537,
+        "aluno.x_normalizar_nome__mutmut_10": 0.013808687998789537,
+        "aluno.x_normalizar_nome__mutmut_11": 0.013808687998789537,
+        "aluno.x_normalizar_nome__mutmut_12": 0.013808687998789537,
+        "aluno.x_normalizar_nome__mutmut_13": 0.013808687998789537,
+        "aluno.x_normalizar_nome__mutmut_14": 0.013808687998789537,
+        "aluno.x_normalizar_nome__mutmut_15": 0.013808687998789537,
+        "aluno.x_normalizar_nome__mutmut_16": 0.013808687998789537,
+        "aluno.x_buscar_aluno__mutmut_1": 0.013808687998789537,
+        "aluno.x_buscar_aluno__mutmut_2": 0.013808687998789537,
+        "aluno.x_buscar_aluno__mutmut_3": 0.013808687998789537,
+        "aluno.x_buscar_aluno__mutmut_4": 0.013808687998789537,
+        "aluno.x_buscar_aluno__mutmut_5": 0.013808687998789537,
+        "aluno.x_buscar_aluno__mutmut_6": 0.013808687998789537,
+        "aluno.x_buscar_aluno__mutmut_7": 0.013808687998789537,
+        "aluno.x_adicionar_aluno__mutmut_1": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_2": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_3": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_4": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_5": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_6": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_7": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_8": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_9": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_10": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_11": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_12": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_13": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_14": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_15": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_16": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_17": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_18": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_19": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_20": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_21": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_22": 0.013999998998770025,
+        "aluno.x_adicionar_aluno__mutmut_23": 0.013999998998770025,
+        "aluno.x_gerar_boletim__mutmut_1": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_2": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_3": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_4": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_5": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_6": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_7": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_8": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_9": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_10": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_11": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_12": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_13": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_14": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_15": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_16": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_17": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_18": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_19": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_20": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_21": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_22": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_23": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_24": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_25": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_26": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_27": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_28": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_29": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_30": 0.0145324229988546,
+        "aluno.x_gerar_boletim__mutmut_31": 0.0145324229988546,
+        "aluno.x_validar_nome__mutmut_1": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_2": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_3": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_4": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_5": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_6": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_7": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_8": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_9": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_10": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_11": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_12": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_13": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_14": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_15": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_16": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_17": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_18": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_19": 0.015700833998607777,
+        "aluno.x_validar_nome__mutmut_20": 0.015700833998607777,
+        "aluno.x_verificar_situacao__mutmut_1": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_2": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_3": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_4": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_5": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_6": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_7": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_8": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_9": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_10": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_11": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_12": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_13": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_14": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_15": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_16": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_17": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_18": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_19": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_20": 0.01592626799924801,
+        "aluno.x_verificar_situacao__mutmut_21": 0.01592626799924801,
+        "aluno.x_calcular_media__mutmut_1": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_2": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_3": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_4": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_5": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_6": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_7": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_8": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_9": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_10": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_11": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_12": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_13": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_14": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_15": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_16": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_17": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_18": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_19": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_20": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_21": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_22": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_23": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_24": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_25": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_26": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_27": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_28": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_29": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_30": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_31": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_32": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_33": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_34": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_35": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_36": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_37": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_38": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_39": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_40": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_41": 0.017410138998684488,
+        "aluno.x_calcular_media__mutmut_42": 0.017410138998684488,
+        "aluno.x_validar_nota__mutmut_1": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_2": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_3": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_4": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_5": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_6": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_7": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_8": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_9": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_10": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_11": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_12": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_13": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_14": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_15": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_16": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_17": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_18": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_19": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_20": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_21": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_22": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_23": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_24": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_25": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_26": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_27": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_28": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_29": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_30": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_31": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_32": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_33": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_34": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_35": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_36": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_37": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_38": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_39": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_40": 0.018726511998920614,
+        "aluno.x_validar_nota__mutmut_41": 0.018726511998920614
+    },
+    "source_span_by_key": {
+        "aluno.x_calcular_media__mutmut_1": [
+            5,
+            7,
+            5,
+            54
+        ],
+        "aluno.x_calcular_media__mutmut_2": [
+            5,
+            7,
+            5,
+            37
+        ],
+        "aluno.x_calcular_media__mutmut_3": [
+            5,
+            13,
+            5,
+            15
+        ],
+        "aluno.x_calcular_media__mutmut_4": [
+            5,
+            30,
+            5,
+            32
+        ],
+        "aluno.x_calcular_media__mutmut_5": [
+            5,
+            47,
+            5,
+            49
+        ],
+        "aluno.x_calcular_media__mutmut_6": [
+            6,
+            14,
+            6,
+            75
+        ],
+        "aluno.x_calcular_media__mutmut_7": [
+            6,
+            25,
+            6,
+            74
+        ],
+        "aluno.x_calcular_media__mutmut_8": [
+            6,
+            25,
+            6,
+            74
+        ],
+        "aluno.x_calcular_media__mutmut_9": [
+            6,
+            25,
+            6,
+            74
+        ],
+        "aluno.x_calcular_media__mutmut_10": [
+            8,
+            7,
+            8,
+            80
+        ],
+        "aluno.x_calcular_media__mutmut_11": [
+            8,
+            11,
+            8,
+            80
+        ],
+        "aluno.x_calcular_media__mutmut_12": [
+            9,
+            14,
+            9,
+            76
+        ],
+        "aluno.x_calcular_media__mutmut_13": [
+            9,
+            25,
+            9,
+            75
+        ],
+        "aluno.x_calcular_media__mutmut_14": [
+            9,
+            25,
+            9,
+            75
+        ],
+        "aluno.x_calcular_media__mutmut_15": [
+            9,
+            25,
+            9,
+            75
+        ],
+        "aluno.x_calcular_media__mutmut_16": [
+            11,
+            7,
+            11,
+            84
+        ],
+        "aluno.x_calcular_media__mutmut_17": [
+            11,
+            7,
+            11,
+            70
+        ],
+        "aluno.x_calcular_media__mutmut_18": [
+            11,
+            7,
+            11,
+            57
+        ],
+        "aluno.x_calcular_media__mutmut_19": [
+            11,
+            7,
+            11,
+            43
+        ],
+        "aluno.x_calcular_media__mutmut_20": [
+            11,
+            7,
+            11,
+            30
+        ],
+        "aluno.x_calcular_media__mutmut_21": [
+            11,
+            12,
+            11,
+            16
+        ],
+        "aluno.x_calcular_media__mutmut_22": [
+            11,
+            15,
+            11,
+            16
+        ],
+        "aluno.x_calcular_media__mutmut_23": [
+            11,
+            25,
+            11,
+            30
+        ],
+        "aluno.x_calcular_media__mutmut_24": [
+            11,
+            28,
+            11,
+            30
+        ],
+        "aluno.x_calcular_media__mutmut_25": [
+            11,
+            39,
+            11,
+            43
+        ],
+        "aluno.x_calcular_media__mutmut_26": [
+            11,
+            42,
+            11,
+            43
+        ],
+        "aluno.x_calcular_media__mutmut_27": [
+            11,
+            52,
+            11,
+            57
+        ],
+        "aluno.x_calcular_media__mutmut_28": [
+            11,
+            55,
+            11,
+            57
+        ],
+        "aluno.x_calcular_media__mutmut_29": [
+            11,
+            66,
+            11,
+            70
+        ],
+        "aluno.x_calcular_media__mutmut_30": [
+            11,
+            69,
+            11,
+            70
+        ],
+        "aluno.x_calcular_media__mutmut_31": [
+            11,
+            79,
+            11,
+            84
+        ],
+        "aluno.x_calcular_media__mutmut_32": [
+            11,
+            82,
+            11,
+            84
+        ],
+        "aluno.x_calcular_media__mutmut_33": [
+            12,
+            14,
+            12,
+            83
+        ],
+        "aluno.x_calcular_media__mutmut_34": [
+            12,
+            25,
+            12,
+            82
+        ],
+        "aluno.x_calcular_media__mutmut_35": [
+            12,
+            25,
+            12,
+            82
+        ],
+        "aluno.x_calcular_media__mutmut_36": [
+            12,
+            25,
+            12,
+            82
+        ],
+        "aluno.x_calcular_media__mutmut_37": [
+            14,
+            4,
+            14,
+            32
+        ],
+        "aluno.x_calcular_media__mutmut_38": [
+            14,
+            11,
+            14,
+            32
+        ],
+        "aluno.x_calcular_media__mutmut_39": [
+            14,
+            11,
+            14,
+            24
+        ],
+        "aluno.x_calcular_media__mutmut_40": [
+            15,
+            4,
+            15,
+            20
+        ],
+        "aluno.x_calcular_media__mutmut_41": [
+            15,
+            12,
+            15,
+            20
+        ],
+        "aluno.x_calcular_media__mutmut_42": [
+            15,
+            19,
+            15,
+            20
+        ],
+        "aluno.x_normalizar_nome__mutmut_1": [
+            21,
+            4,
+            21,
+            45
+        ],
+        "aluno.x_normalizar_nome__mutmut_2": [
+            21,
+            11,
+            21,
+            45
+        ],
+        "aluno.x_normalizar_nome__mutmut_3": [
+            21,
+            11,
+            21,
+            45
+        ],
+        "aluno.x_normalizar_nome__mutmut_4": [
+            21,
+            11,
+            21,
+            45
+        ],
+        "aluno.x_normalizar_nome__mutmut_5": [
+            21,
+            11,
+            21,
+            45
+        ],
+        "aluno.x_normalizar_nome__mutmut_6": [
+            21,
+            33,
+            21,
+            38
+        ],
+        "aluno.x_normalizar_nome__mutmut_7": [
+            21,
+            33,
+            21,
+            38
+        ],
+        "aluno.x_normalizar_nome__mutmut_8": [
+            22,
+            4,
+            25,
+            5
+        ],
+        "aluno.x_normalizar_nome__mutmut_9": [
+            22,
+            11,
+            25,
+            5
+        ],
+        "aluno.x_normalizar_nome__mutmut_10": [
+            22,
+            11,
+            22,
+            13
+        ],
+        "aluno.x_normalizar_nome__mutmut_11": [
+            24,
+            11,
+            24,
+            42
+        ],
+        "aluno.x_normalizar_nome__mutmut_12": [
+            24,
+            42,
+            24,
+            50
+        ],
+        "aluno.x_normalizar_nome__mutmut_13": [
+            24,
+            46,
+            24,
+            50
+        ],
+        "aluno.x_normalizar_nome__mutmut_14": [
+            24,
+            46,
+            24,
+            50
+        ],
+        "aluno.x_normalizar_nome__mutmut_15": [
+            24,
+            46,
+            24,
+            50
+        ],
+        "aluno.x_normalizar_nome__mutmut_16": [
+            26,
+            11,
+            26,
+            31
+        ],
+        "aluno.x_validar_nota__mutmut_1": [
+            31,
+            12,
+            31,
+            14
+        ],
+        "aluno.x_validar_nota__mutmut_2": [
+            32,
+            14,
+            32,
+            68
+        ],
+        "aluno.x_validar_nota__mutmut_3": [
+            32,
+            25,
+            32,
+            67
+        ],
+        "aluno.x_validar_nota__mutmut_4": [
+            32,
+            25,
+            32,
+            67
+        ],
+        "aluno.x_validar_nota__mutmut_5": [
+            32,
+            25,
+            32,
+            67
+        ],
+        "aluno.x_validar_nota__mutmut_6": [
+            34,
+            7,
+            34,
+            49
+        ],
+        "aluno.x_validar_nota__mutmut_7": [
+            34,
+            33,
+            34,
+            49
+        ],
+        "aluno.x_validar_nota__mutmut_8": [
+            35,
+            14,
+            35,
+            71
+        ],
+        "aluno.x_validar_nota__mutmut_9": [
+            35,
+            25,
+            35,
+            70
+        ],
+        "aluno.x_validar_nota__mutmut_10": [
+            35,
+            25,
+            35,
+            70
+        ],
+        "aluno.x_validar_nota__mutmut_11": [
+            35,
+            25,
+            35,
+            70
+        ],
+        "aluno.x_validar_nota__mutmut_12": [
+            39,
+            12,
+            39,
+            30
+        ],
+        "aluno.x_validar_nota__mutmut_13": [
+            39,
+            19,
+            39,
+            30
+        ],
+        "aluno.x_validar_nota__mutmut_14": [
+            41,
+            18,
+            41,
+            73
+        ],
+        "aluno.x_validar_nota__mutmut_15": [
+            41,
+            29,
+            41,
+            72
+        ],
+        "aluno.x_validar_nota__mutmut_16": [
+            41,
+            29,
+            41,
+            72
+        ],
+        "aluno.x_validar_nota__mutmut_17": [
+            41,
+            29,
+            41,
+            72
+        ],
+        "aluno.x_validar_nota__mutmut_18": [
+            43,
+            7,
+            43,
+            41
+        ],
+        "aluno.x_validar_nota__mutmut_19": [
+            44,
+            14,
+            44,
+            69
+        ],
+        "aluno.x_validar_nota__mutmut_20": [
+            44,
+            25,
+            44,
+            68
+        ],
+        "aluno.x_validar_nota__mutmut_21": [
+            44,
+            25,
+            44,
+            68
+        ],
+        "aluno.x_validar_nota__mutmut_22": [
+            44,
+            25,
+            44,
+            68
+        ],
+        "aluno.x_validar_nota__mutmut_23": [
+            46,
+            7,
+            46,
+            28
+        ],
+        "aluno.x_validar_nota__mutmut_24": [
+            46,
+            11,
+            46,
+            15
+        ],
+        "aluno.x_validar_nota__mutmut_25": [
+            46,
+            14,
+            46,
+            15
+        ],
+        "aluno.x_validar_nota__mutmut_26": [
+            46,
+            23,
+            46,
+            28
+        ],
+        "aluno.x_validar_nota__mutmut_27": [
+            46,
+            26,
+            46,
+            28
+        ],
+        "aluno.x_validar_nota__mutmut_28": [
+            47,
+            14,
+            47,
+            74
+        ],
+        "aluno.x_validar_nota__mutmut_29": [
+            47,
+            25,
+            47,
+            73
+        ],
+        "aluno.x_validar_nota__mutmut_30": [
+            47,
+            25,
+            47,
+            73
+        ],
+        "aluno.x_validar_nota__mutmut_31": [
+            47,
+            25,
+            47,
+            73
+        ],
+        "aluno.x_validar_nota__mutmut_32": [
+            49,
+            7,
+            49,
+            21
+        ],
+        "aluno.x_validar_nota__mutmut_33": [
+            49,
+            7,
+            49,
+            21
+        ],
+        "aluno.x_validar_nota__mutmut_34": [
+            49,
+            7,
+            49,
+            21
+        ],
+        "aluno.x_validar_nota__mutmut_35": [
+            49,
+            7,
+            49,
+            21
+        ],
+        "aluno.x_validar_nota__mutmut_36": [
+            49,
+            19,
+            49,
+            20
+        ],
+        "aluno.x_validar_nota__mutmut_37": [
+            49,
+            21,
+            49,
+            29
+        ],
+        "aluno.x_validar_nota__mutmut_38": [
+            50,
+            14,
+            50,
+            86
+        ],
+        "aluno.x_validar_nota__mutmut_39": [
+            50,
+            25,
+            50,
+            85
+        ],
+        "aluno.x_validar_nota__mutmut_40": [
+            50,
+            25,
+            50,
+            85
+        ],
+        "aluno.x_validar_nota__mutmut_41": [
+            50,
+            25,
+            50,
+            85
+        ],
+        "aluno.x_validar_nome__mutmut_1": [
+            55,
+            7,
+            55,
+            32
+        ],
+        "aluno.x_validar_nome__mutmut_2": [
+            56,
+            14,
+            56,
+            70
+        ],
+        "aluno.x_validar_nome__mutmut_3": [
+            56,
+            25,
+            56,
+            69
+        ],
+        "aluno.x_validar_nome__mutmut_4": [
+            56,
+            25,
+            56,
+            69
+        ],
+        "aluno.x_validar_nome__mutmut_5": [
+            56,
+            25,
+            56,
+            69
+        ],
+        "aluno.x_validar_nome__mutmut_6": [
+            58,
+            7,
+            58,
+            23
+        ],
+        "aluno.x_validar_nome__mutmut_7": [
+            59,
+            14,
+            59,
+            71
+        ],
+        "aluno.x_validar_nome__mutmut_8": [
+            59,
+            25,
+            59,
+            70
+        ],
+        "aluno.x_validar_nome__mutmut_9": [
+            59,
+            25,
+            59,
+            70
+        ],
+        "aluno.x_validar_nome__mutmut_10": [
+            59,
+            25,
+            59,
+            70
+        ],
+        "aluno.x_validar_nome__mutmut_11": [
+            62,
+            14,
+            62,
+            81
+        ],
+        "aluno.x_validar_nome__mutmut_12": [
+            62,
+            25,
+            62,
+            80
+        ],
+        "aluno.x_validar_nome__mutmut_13": [
+            62,
+            25,
+            62,
+            80
+        ],
+        "aluno.x_validar_nome__mutmut_14": [
+            62,
+            25,
+            62,
+            80
+        ],
+        "aluno.x_validar_nome__mutmut_15": [
+            64,
+            16,
+            64,
+            21
+        ],
+        "aluno.x_validar_nome__mutmut_16": [
+            64,
+            19,
+            64,
+            21
+        ],
+        "aluno.x_validar_nome__mutmut_17": [
+            65,
+            14,
+            65,
+            85
+        ],
+        "aluno.x_validar_nome__mutmut_18": [
+            65,
+            25,
+            65,
+            84
+        ],
+        "aluno.x_validar_nome__mutmut_19": [
+            65,
+            25,
+            65,
+            84
+        ],
+        "aluno.x_validar_nome__mutmut_20": [
+            65,
+            25,
+            65,
+            84
+        ],
+        "aluno.x_verificar_situacao__mutmut_1": [
+            71,
+            8,
+            71,
+            26
+        ],
+        "aluno.x_verificar_situacao__mutmut_2": [
+            73,
+            4,
+            73,
+            47
+        ],
+        "aluno.x_verificar_situacao__mutmut_3": [
+            73,
+            12,
+            73,
+            47
+        ],
+        "aluno.x_verificar_situacao__mutmut_4": [
+            73,
+            12,
+            73,
+            47
+        ],
+        "aluno.x_verificar_situacao__mutmut_5": [
+            73,
+            12,
+            73,
+            47
+        ],
+        "aluno.x_verificar_situacao__mutmut_6": [
+            73,
+            12,
+            73,
+            47
+        ],
+        "aluno.x_verificar_situacao__mutmut_7": [
+            73,
+            12,
+            73,
+            47
+        ],
+        "aluno.x_verificar_situacao__mutmut_8": [
+            73,
+            12,
+            73,
+            47
+        ],
+        "aluno.x_verificar_situacao__mutmut_9": [
+            75,
+            12,
+            75,
+            17
+        ],
+        "aluno.x_verificar_situacao__mutmut_10": [
+            75,
+            16,
+            75,
+            17
+        ],
+        "aluno.x_verificar_situacao__mutmut_11": [
+            76,
+            15,
+            76,
+            25
+        ],
+        "aluno.x_verificar_situacao__mutmut_12": [
+            76,
+            15,
+            76,
+            25
+        ],
+        "aluno.x_verificar_situacao__mutmut_13": [
+            76,
+            15,
+            76,
+            25
+        ],
+        "aluno.x_verificar_situacao__mutmut_14": [
+            78,
+            12,
+            78,
+            17
+        ],
+        "aluno.x_verificar_situacao__mutmut_15": [
+            78,
+            16,
+            78,
+            17
+        ],
+        "aluno.x_verificar_situacao__mutmut_16": [
+            79,
+            15,
+            79,
+            28
+        ],
+        "aluno.x_verificar_situacao__mutmut_17": [
+            79,
+            15,
+            79,
+            28
+        ],
+        "aluno.x_verificar_situacao__mutmut_18": [
+            79,
+            15,
+            79,
+            28
+        ],
+        "aluno.x_verificar_situacao__mutmut_19": [
+            82,
+            11,
+            82,
+            22
+        ],
+        "aluno.x_verificar_situacao__mutmut_20": [
+            82,
+            11,
+            82,
+            22
+        ],
+        "aluno.x_verificar_situacao__mutmut_21": [
+            82,
+            11,
+            82,
+            22
+        ],
+        "aluno.x_gerar_boletim__mutmut_1": [
+            87,
+            4,
+            87,
+            22
+        ],
+        "aluno.x_gerar_boletim__mutmut_2": [
+            89,
+            4,
+            89,
+            23
+        ],
+        "aluno.x_gerar_boletim__mutmut_3": [
+            90,
+            4,
+            90,
+            23
+        ],
+        "aluno.x_gerar_boletim__mutmut_4": [
+            91,
+            4,
+            91,
+            23
+        ],
+        "aluno.x_gerar_boletim__mutmut_5": [
+            93,
+            4,
+            93,
+            47
+        ],
+        "aluno.x_gerar_boletim__mutmut_6": [
+            93,
+            12,
+            93,
+            47
+        ],
+        "aluno.x_gerar_boletim__mutmut_7": [
+            93,
+            12,
+            93,
+            47
+        ],
+        "aluno.x_gerar_boletim__mutmut_8": [
+            93,
+            12,
+            93,
+            47
+        ],
+        "aluno.x_gerar_boletim__mutmut_9": [
+            93,
+            12,
+            93,
+            47
+        ],
+        "aluno.x_gerar_boletim__mutmut_10": [
+            93,
+            12,
+            93,
+            47
+        ],
+        "aluno.x_gerar_boletim__mutmut_11": [
+            93,
+            12,
+            93,
+            47
+        ],
+        "aluno.x_gerar_boletim__mutmut_12": [
+            95,
+            4,
+            95,
+            54
+        ],
+        "aluno.x_gerar_boletim__mutmut_13": [
+            95,
+            15,
+            95,
+            54
+        ],
+        "aluno.x_gerar_boletim__mutmut_14": [
+            95,
+            15,
+            95,
+            54
+        ],
+        "aluno.x_gerar_boletim__mutmut_15": [
+            95,
+            15,
+            95,
+            54
+        ],
+        "aluno.x_gerar_boletim__mutmut_16": [
+            95,
+            15,
+            95,
+            54
+        ],
+        "aluno.x_gerar_boletim__mutmut_17": [
+            95,
+            15,
+            95,
+            54
+        ],
+        "aluno.x_gerar_boletim__mutmut_18": [
+            95,
+            15,
+            95,
+            54
+        ],
+        "aluno.x_gerar_boletim__mutmut_19": [
+            97,
+            4,
+            104,
+            5
+        ],
+        "aluno.x_gerar_boletim__mutmut_20": [
+            98,
+            8,
+            98,
+            14
+        ],
+        "aluno.x_gerar_boletim__mutmut_21": [
+            98,
+            8,
+            98,
+            14
+        ],
+        "aluno.x_gerar_boletim__mutmut_22": [
+            99,
+            8,
+            99,
+            15
+        ],
+        "aluno.x_gerar_boletim__mutmut_23": [
+            99,
+            8,
+            99,
+            15
+        ],
+        "aluno.x_gerar_boletim__mutmut_24": [
+            100,
+            8,
+            100,
+            15
+        ],
+        "aluno.x_gerar_boletim__mutmut_25": [
+            100,
+            8,
+            100,
+            15
+        ],
+        "aluno.x_gerar_boletim__mutmut_26": [
+            101,
+            8,
+            101,
+            15
+        ],
+        "aluno.x_gerar_boletim__mutmut_27": [
+            101,
+            8,
+            101,
+            15
+        ],
+        "aluno.x_gerar_boletim__mutmut_28": [
+            102,
+            8,
+            102,
+            15
+        ],
+        "aluno.x_gerar_boletim__mutmut_29": [
+            102,
+            8,
+            102,
+            15
+        ],
+        "aluno.x_gerar_boletim__mutmut_30": [
+            103,
+            8,
+            103,
+            18
+        ],
+        "aluno.x_gerar_boletim__mutmut_31": [
+            103,
+            8,
+            103,
+            18
+        ],
+        "aluno.x_adicionar_aluno__mutmut_1": [
+            111,
+            4,
+            111,
+            22
+        ],
+        "aluno.x_adicionar_aluno__mutmut_2": [
+            112,
+            4,
+            112,
+            23
+        ],
+        "aluno.x_adicionar_aluno__mutmut_3": [
+            113,
+            4,
+            113,
+            23
+        ],
+        "aluno.x_adicionar_aluno__mutmut_4": [
+            114,
+            4,
+            114,
+            23
+        ],
+        "aluno.x_adicionar_aluno__mutmut_5": [
+            116,
+            7,
+            116,
+            39
+        ],
+        "aluno.x_adicionar_aluno__mutmut_6": [
+            116,
+            7,
+            116,
+            39
+        ],
+        "aluno.x_adicionar_aluno__mutmut_7": [
+            116,
+            7,
+            116,
+            39
+        ],
+        "aluno.x_adicionar_aluno__mutmut_8": [
+            116,
+            7,
+            116,
+            39
+        ],
+        "aluno.x_adicionar_aluno__mutmut_9": [
+            116,
+            40,
+            116,
+            46
+        ],
+        "aluno.x_adicionar_aluno__mutmut_10": [
+            117,
+            14,
+            117,
+            53
+        ],
+        "aluno.x_adicionar_aluno__mutmut_11": [
+            117,
+            25,
+            117,
+            52
+        ],
+        "aluno.x_adicionar_aluno__mutmut_12": [
+            117,
+            25,
+            117,
+            52
+        ],
+        "aluno.x_adicionar_aluno__mutmut_13": [
+            117,
+            25,
+            117,
+            52
+        ],
+        "aluno.x_adicionar_aluno__mutmut_14": [
+            119,
+            4,
+            119,
+            54
+        ],
+        "aluno.x_adicionar_aluno__mutmut_15": [
+            119,
+            14,
+            119,
+            54
+        ],
+        "aluno.x_adicionar_aluno__mutmut_16": [
+            119,
+            14,
+            119,
+            54
+        ],
+        "aluno.x_adicionar_aluno__mutmut_17": [
+            119,
+            14,
+            119,
+            54
+        ],
+        "aluno.x_adicionar_aluno__mutmut_18": [
+            119,
+            14,
+            119,
+            54
+        ],
+        "aluno.x_adicionar_aluno__mutmut_19": [
+            119,
+            14,
+            119,
+            54
+        ],
+        "aluno.x_adicionar_aluno__mutmut_20": [
+            119,
+            14,
+            119,
+            54
+        ],
+        "aluno.x_adicionar_aluno__mutmut_21": [
+            119,
+            14,
+            119,
+            54
+        ],
+        "aluno.x_adicionar_aluno__mutmut_22": [
+            119,
+            14,
+            119,
+            54
+        ],
+        "aluno.x_adicionar_aluno__mutmut_23": [
+            121,
+            4,
+            121,
+            32
+        ],
+        "aluno.x_buscar_aluno__mutmut_1": [
+            128,
+            4,
+            128,
+            22
+        ],
+        "aluno.x_buscar_aluno__mutmut_2": [
+            130,
+            4,
+            130,
+            38
+        ],
+        "aluno.x_buscar_aluno__mutmut_3": [
+            130,
+            17,
+            130,
+            38
+        ],
+        "aluno.x_buscar_aluno__mutmut_4": [
+            134,
+            11,
+            134,
+            41
+        ],
+        "aluno.x_buscar_aluno__mutmut_5": [
+            134,
+            33,
+            134,
+            39
+        ],
+        "aluno.x_buscar_aluno__mutmut_6": [
+            134,
+            33,
+            134,
+            39
+        ],
+        "aluno.x_buscar_aluno__mutmut_7": [
+            134,
+            41,
+            134,
+            55
+        ],
+        "aluno.x_remover_aluno__mutmut_1": [
+            142,
+            4,
+            142,
+            22
+        ],
+        "aluno.x_remover_aluno__mutmut_2": [
+            144,
+            4,
+            144,
+            44
+        ],
+        "aluno.x_remover_aluno__mutmut_3": [
+            144,
+            12,
+            144,
+            44
+        ],
+        "aluno.x_remover_aluno__mutmut_4": [
+            144,
+            12,
+            144,
+            44
+        ],
+        "aluno.x_remover_aluno__mutmut_5": [
+            144,
+            12,
+            144,
+            44
+        ],
+        "aluno.x_remover_aluno__mutmut_6": [
+            144,
+            12,
+            144,
+            44
+        ],
+        "aluno.x_remover_aluno__mutmut_7": [
+            146,
+            13,
+            146,
+            19
+        ],
+        "aluno.x_remover_aluno__mutmut_8": [
+            147,
+            8,
+            147,
+            34
+        ],
+        "aluno.x_remover_aluno__mutmut_9": [
+            151,
+            11,
+            151,
+            55
+        ],
+        "aluno.x_remover_aluno__mutmut_10": [
+            151,
+            22,
+            151,
+            54
+        ],
+        "aluno.x_remover_aluno__mutmut_11": [
+            151,
+            22,
+            151,
+            54
+        ],
+        "aluno.x_remover_aluno__mutmut_12": [
+            151,
+            22,
+            151,
+            54
+        ],
+        "aluno.x_atualizar_notas__mutmut_1": [
+            156,
+            4,
+            156,
+            22
+        ],
+        "aluno.x_atualizar_notas__mutmut_2": [
+            158,
+            4,
+            158,
+            44
+        ],
+        "aluno.x_atualizar_notas__mutmut_3": [
+            158,
+            12,
+            158,
+            44
+        ],
+        "aluno.x_atualizar_notas__mutmut_4": [
+            158,
+            12,
+            158,
+            44
+        ],
+        "aluno.x_atualizar_notas__mutmut_5": [
+            158,
+            12,
+            158,
+            44
+        ],
+        "aluno.x_atualizar_notas__mutmut_6": [
+            158,
+            12,
+            158,
+            44
+        ],
+        "aluno.x_atualizar_notas__mutmut_7": [
+            160,
+            13,
+            160,
+            15
+        ],
+        "aluno.x_atualizar_notas__mutmut_8": [
+            164,
+            7,
+            164,
+            25
+        ],
+        "aluno.x_atualizar_notas__mutmut_9": [
+            166,
+            4,
+            166,
+            31
+        ],
+        "aluno.x_atualizar_notas__mutmut_10": [
+            166,
+            10,
+            166,
+            17
+        ],
+        "aluno.x_atualizar_notas__mutmut_11": [
+            166,
+            10,
+            166,
+            17
+        ],
+        "aluno.x_atualizar_notas__mutmut_12": [
+            167,
+            4,
+            167,
+            31
+        ],
+        "aluno.x_atualizar_notas__mutmut_13": [
+            167,
+            10,
+            167,
+            17
+        ],
+        "aluno.x_atualizar_notas__mutmut_14": [
+            167,
+            10,
+            167,
+            17
+        ],
+        "aluno.x_atualizar_notas__mutmut_15": [
+            168,
+            4,
+            168,
+            31
+        ],
+        "aluno.x_atualizar_notas__mutmut_16": [
+            168,
+            10,
+            168,
+            17
+        ],
+        "aluno.x_atualizar_notas__mutmut_17": [
+            168,
+            10,
+            168,
+            17
+        ],
+        "aluno.x_atualizar_notas__mutmut_18": [
+            169,
+            4,
+            169,
+            71
+        ],
+        "aluno.x_atualizar_notas__mutmut_19": [
+            169,
+            10,
+            169,
+            17
+        ],
+        "aluno.x_atualizar_notas__mutmut_20": [
+            169,
+            10,
+            169,
+            17
+        ],
+        "aluno.x_atualizar_notas__mutmut_21": [
+            169,
+            21,
+            169,
+            71
+        ],
+        "aluno.x_atualizar_notas__mutmut_22": [
+            169,
+            21,
+            169,
+            71
+        ],
+        "aluno.x_atualizar_notas__mutmut_23": [
+            169,
+            21,
+            169,
+            71
+        ],
+        "aluno.x_atualizar_notas__mutmut_24": [
+            169,
+            21,
+            169,
+            71
+        ],
+        "aluno.x_atualizar_notas__mutmut_25": [
+            169,
+            21,
+            169,
+            71
+        ],
+        "aluno.x_atualizar_notas__mutmut_26": [
+            169,
+            21,
+            169,
+            71
+        ],
+        "aluno.x_atualizar_notas__mutmut_27": [
+            170,
+            4,
+            170,
+            78
+        ],
+        "aluno.x_atualizar_notas__mutmut_28": [
+            170,
+            10,
+            170,
+            20
+        ],
+        "aluno.x_atualizar_notas__mutmut_29": [
+            170,
+            10,
+            170,
+            20
+        ],
+        "aluno.x_atualizar_notas__mutmut_30": [
+            170,
+            24,
+            170,
+            78
+        ],
+        "aluno.x_atualizar_notas__mutmut_31": [
+            170,
+            24,
+            170,
+            78
+        ],
+        "aluno.x_atualizar_notas__mutmut_32": [
+            170,
+            24,
+            170,
+            78
+        ],
+        "aluno.x_atualizar_notas__mutmut_33": [
+            170,
+            24,
+            170,
+            78
+        ],
+        "aluno.x_atualizar_notas__mutmut_34": [
+            170,
+            24,
+            170,
+            78
+        ],
+        "aluno.x_atualizar_notas__mutmut_35": [
+            170,
+            24,
+            170,
+            78
+        ],
+        "aluno.x_calcular_media_geral_da_turma__mutmut_1": [
+            177,
+            24,
+            177,
+            29
+        ],
+        "aluno.x_calcular_media_geral_da_turma__mutmut_2": [
+            177,
+            28,
+            177,
+            29
+        ],
+        "aluno.x_calcular_media_geral_da_turma__mutmut_3": [
+            178,
+            15,
+            178,
+            16
+        ],
+        "aluno.x_calcular_media_geral_da_turma__mutmut_4": [
+            180,
+            4,
+            180,
+            12
+        ],
+        "aluno.x_calcular_media_geral_da_turma__mutmut_5": [
+            180,
+            11,
+            180,
+            12
+        ],
+        "aluno.x_calcular_media_geral_da_turma__mutmut_6": [
+            184,
+            8,
+            184,
+            36
+        ],
+        "aluno.x_calcular_media_geral_da_turma__mutmut_7": [
+            184,
+            15,
+            184,
+            36
+        ],
+        "aluno.x_calcular_media_geral_da_turma__mutmut_8": [
+            184,
+            28,
+            184,
+            35
+        ],
+        "aluno.x_calcular_media_geral_da_turma__mutmut_9": [
+            184,
+            28,
+            184,
+            35
+        ],
+        "aluno.x_calcular_media_geral_da_turma__mutmut_10": [
+            186,
+            4,
+            186,
+            42
+        ],
+        "aluno.x_calcular_media_geral_da_turma__mutmut_11": [
+            186,
+            18,
+            186,
+            42
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_1": [
+            192,
+            4,
+            196,
+            5
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_2": [
+            193,
+            8,
+            193,
+            18
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_3": [
+            193,
+            8,
+            193,
+            18
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_4": [
+            193,
+            8,
+            193,
+            18
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_5": [
+            193,
+            20,
+            193,
+            21
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_6": [
+            194,
+            8,
+            194,
+            21
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_7": [
+            194,
+            8,
+            194,
+            21
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_8": [
+            194,
+            8,
+            194,
+            21
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_9": [
+            194,
+            23,
+            194,
+            24
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_10": [
+            195,
+            8,
+            195,
+            19
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_11": [
+            195,
+            8,
+            195,
+            19
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_12": [
+            195,
+            8,
+            195,
+            19
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_13": [
+            195,
+            21,
+            195,
+            22
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_14": [
+            200,
+            8,
+            200,
+            36
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_15": [
+            200,
+            25,
+            200,
+            35
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_16": [
+            200,
+            25,
+            200,
+            35
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_17": [
+            202,
+            8,
+            202,
+            53
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_18": [
+            202,
+            30,
+            202,
+            53
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_19": [
+            202,
+            52,
+            202,
+            53
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_1": [
+            209,
+            24,
+            209,
+            29
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_2": [
+            209,
+            28,
+            209,
+            29
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_3": [
+            212,
+            4,
+            212,
+            34
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_4": [
+            212,
+            32,
+            212,
+            33
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_5": [
+            214,
+            4,
+            214,
+            36
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_6": [
+            216,
+            30,
+            216,
+            31
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_7": [
+            218,
+            17,
+            218,
+            24
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_8": [
+            218,
+            17,
+            218,
+            24
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_9": [
+            218,
+            25,
+            218,
+            49
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_10": [
+            218,
+            41,
+            218,
+            48
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_11": [
+            218,
+            41,
+            218,
+            48
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_12": [
+            219,
+            12,
+            219,
+            32
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_13": [
+            220,
+            12,
+            220,
+            37
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_14": [
+            221,
+            19,
+            221,
+            26
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_15": [
+            221,
+            19,
+            221,
+            26
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_16": [
+            221,
+            27,
+            221,
+            52
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_17": [
+            221,
+            44,
+            221,
+            51
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_18": [
+            221,
+            44,
+            221,
+            51
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_19": [
+            222,
+            11,
+            222,
+            40
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_1": [
+            229,
+            4,
+            229,
+            33
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_2": [
+            230,
+            13,
+            230,
+            32
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_3": [
+            231,
+            17,
+            231,
+            43
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_4": [
+            231,
+            17,
+            231,
+            43
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_5": [
+            231,
+            17,
+            231,
+            43
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_6": [
+            231,
+            17,
+            231,
+            43
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_7": [
+            231,
+            23,
+            231,
+            28
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_8": [
+            231,
+            27,
+            231,
+            28
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_9": [
+            232,
+            26,
+            232,
+            33
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_10": [
+            232,
+            26,
+            232,
+            33
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_11": [
+            232,
+            34,
+            232,
+            56
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_12": [
+            232,
+            48,
+            232,
+            55
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_13": [
+            232,
+            48,
+            232,
+            55
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_14": [
+            233,
+            16,
+            233,
+            39
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_15": [
+            234,
+            16,
+            234,
+            39
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_16": [
+            235,
+            16,
+            235,
+            39
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_1": [
+            241,
+            4,
+            241,
+            18
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_2": [
+            244,
+            11,
+            244,
+            35
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_3": [
+            244,
+            11,
+            244,
+            35
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_4": [
+            244,
+            11,
+            244,
+            35
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_5": [
+            244,
+            11,
+            244,
+            35
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_6": [
+            244,
+            23,
+            244,
+            30
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_7": [
+            244,
+            23,
+            244,
+            30
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_8": [
+            244,
+            33,
+            244,
+            34
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_9": [
+            244,
+            35,
+            244,
+            54
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_10": [
+            244,
+            39,
+            244,
+            54
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_11": [
+            244,
+            39,
+            244,
+            54
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_12": [
+            244,
+            39,
+            244,
+            54
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_13": [
+            244,
+            39,
+            244,
+            54
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_14": [
+            244,
+            52,
+            244,
+            53
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_15": [
+            245,
+            12,
+            245,
+            35
+        ]
+    },
+    "removed_span_by_key": {
+        "aluno.x_calcular_media__mutmut_11": [
+            8,
+            15,
+            8,
+            79
+        ],
+        "aluno.x_calcular_media__mutmut_37": [
+            14,
+            11,
+            14,
+            32
+        ],
+        "aluno.x_calcular_media__mutmut_40": [
+            15,
+            12,
+            15,
+            20
+        ],
+        "aluno.x_normalizar_nome__mutmut_1": [
+            21,
+            11,
+            21,
+            45
+        ],
+        "aluno.x_normalizar_nome__mutmut_8": [
+            22,
+            11,
+            25,
+            5
+        ],
+        "aluno.x_normalizar_nome__mutmut_9": [
+            23,
+            8,
+            24,
+            50
+        ],
+        "aluno.x_validar_nota__mutmut_12": [
+            39,
+            19,
+            39,
+            30
+        ],
+        "aluno.x_verificar_situacao__mutmut_2": [
+            73,
+            12,
+            73,
+            47
+        ],
+        "aluno.x_gerar_boletim__mutmut_5": [
+            93,
+            12,
+            93,
+            47
+        ],
+        "aluno.x_gerar_boletim__mutmut_12": [
+            95,
+            15,
+            95,
+            54
+        ],
+        "aluno.x_gerar_boletim__mutmut_19": [
+            97,
+            14,
+            104,
+            5
+        ],
+        "aluno.x_adicionar_aluno__mutmut_14": [
+            119,
+            14,
+            119,
+            54
+        ],
+        "aluno.x_buscar_aluno__mutmut_2": [
+            130,
+            17,
+            130,
+            38
+        ],
+        "aluno.x_buscar_aluno__mutmut_4": [
+            134,
+            27,
+            134,
+            40
+        ],
+        "aluno.x_remover_aluno__mutmut_2": [
+            144,
+            12,
+            144,
+            44
+        ],
+        "aluno.x_atualizar_notas__mutmut_2": [
+            158,
+            12,
+            158,
+            44
+        ],
+        "aluno.x_atualizar_notas__mutmut_18": [
+            169,
+            21,
+            169,
+            71
+        ],
+        "aluno.x_atualizar_notas__mutmut_27": [
+            170,
+            24,
+            170,
+            78
+        ],
+        "aluno.x_calcular_media_geral_da_turma__mutmut_6": [
+            184,
+            15,
+            184,
+            36
+        ],
+        "aluno.x_calcular_media_geral_da_turma__mutmut_10": [
+            186,
+            18,
+            186,
+            42
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_1": [
+            192,
+            16,
+            196,
+            5
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_14": [
+            200,
+            19,
+            200,
+            36
+        ],
+        "aluno.x_contar_situacoes_da_turma__mutmut_17": [
+            202,
+            30,
+            202,
+            53
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_3": [
+            212,
+            19,
+            212,
+            34
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_5": [
+            214,
+            22,
+            214,
+            36
+        ],
+        "aluno.x_melhores_alunos_da_turma__mutmut_13": [
+            220,
+            30,
+            220,
+            37
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_1": [
+            229,
+            14,
+            229,
+            33
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_2": [
+            230,
+            19,
+            230,
+            31
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_3": [
+            231,
+            23,
+            231,
+            28
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_4": [
+            231,
+            30,
+            231,
+            42
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_5": [
+            231,
+            23,
+            231,
+            28
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_6": [
+            231,
+            30,
+            231,
+            42
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_14": [
+            233,
+            29,
+            233,
+            39
+        ],
+        "aluno.x_ordenar_alunos_por_media__mutmut_15": [
+            234,
+            29,
+            234,
+            39
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_1": [
+            241,
+            16,
+            241,
+            18
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_2": [
+            244,
+            17,
+            244,
+            31
+        ],
+        "aluno.x_buscar_aluno_por_media__mutmut_4": [
+            244,
+            17,
+            244,
+            31
+        ]
+    }
+}

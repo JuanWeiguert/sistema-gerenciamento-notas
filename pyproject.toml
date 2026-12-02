@@ -1,0 +1,4 @@
+[tool.mutmut]
+source_paths = ["aluno.py", "arquivo.py"]
+pytest_add_cli_args_test_selection = ["test_aluno.py", "test_arquivo.py"]
+mutants_dir = "resultados/experimento-mutacao/mutmut/ubuntu-python-3.12.3/mutants"
