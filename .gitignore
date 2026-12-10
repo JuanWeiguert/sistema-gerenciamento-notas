@@ -4,8 +4,7 @@ __pycache__/
 venv/
 .venv/
 alunos.json
-.coverage
-htmlcov/
 
-# Relatórios de cobertura e testes de mutação
-coverage/
+# Dados temporários do Coverage.py
+.coverage*
+htmlcov/
