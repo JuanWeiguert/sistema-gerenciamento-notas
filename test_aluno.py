@@ -235,11 +235,6 @@ def test_terceira_nota_negativa_dar_erro():
     with pytest.raises(ValueError):
         verificar_situacao(8, 7, -1)
 
-def test_aluno_media_decimal():
-
-    resultado = verificar_situacao(0.2, 8.2, 6.6) # media = 5.0
-
-    assert resultado == "Recuperação"
 
 @pytest.mark.parametrize("n1, n2, n3, esperado", [
     (0.2, 8.2, 6.6, "Recuperação"),  # soma 15,0: antes dava 4.999999999999999
@@ -353,9 +348,6 @@ def test_adicionar_aluno_retorna_lista_atualizada():
     assert resultado is alunos
     assert len(resultado) == 1
     assert resultado[0]["nome"] == "Juan"
-
-
-
 
 
 def test_buscar_aluno_pelo_nome():
