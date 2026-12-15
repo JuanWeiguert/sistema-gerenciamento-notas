@@ -1,4 +1,5 @@
 import unicodedata
+from decimal import Decimal
 
 def calcular_media(nota1, nota2, nota3):
 
@@ -11,10 +12,8 @@ def calcular_media(nota1, nota2, nota3):
     if nota1 < 0 or nota1 > 10 or nota2 < 0 or nota2 > 10 or nota3 < 0 or nota3 > 10:
         raise ValueError("Nota inválida. Todas as notas devem estar entre 0 e 10.")
 
-    soma = nota1 + nota2 + nota3
-    media = soma / 3
-
-    return media
+    soma = sum(Decimal(str(n)) for n in (nota1, nota2, nota3))
+    return float(soma / 3)
 
 
 def normalizar_nome(nome):

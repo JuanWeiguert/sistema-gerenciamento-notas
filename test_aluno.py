@@ -81,6 +81,10 @@ def test_calcular_terceira_media_negativa_proxima_de_zero():
     with pytest.raises(ValueError):
         calcular_media(8, 7, -0.5)
 
+def test_calcular_media_nao_acumula_erro_de_float():
+    assert calcular_media(0.2, 8.2, 6.6) == 5.0
+    assert calcular_media(6.6, 9.7, 4.7) == 7.0
+
 
 def test_validar_nota_none():
 
@@ -288,6 +292,12 @@ def test_gerar_boletim_nota_invalida():
 
     with pytest.raises(ValueError):
         gerar_boletim("Juan", 11, 7, 9)
+
+def test_gerar_boletim_grava_media_sem_erro_de_float():
+    boletim = gerar_boletim("Ana", 0.2, 8.2, 6.6)
+
+    assert boletim["media"] == 5.0
+    assert boletim["situacao"] == "Recuperação"
 
 
 def test_adicionar_aluno_na_lista():
