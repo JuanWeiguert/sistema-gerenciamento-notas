@@ -50,6 +50,40 @@ def validar_nota(nota):
         raise ValueError("Nota inválida. A nota deve ter no máximo uma casa decimal.")
 
 
+LIMITE_APROVACAO = 210    # média 7,0 → soma das 3 notas em décimos
+LIMITE_RECUPERACAO = 150  # média 5,0 → soma das 3 notas em décimos
+
+def verificar_situacao(nota1, nota2, nota3):
+
+    for nota in [nota1, nota2, nota3]:
+        validar_nota(nota)
+
+    calcular_media(nota1, nota2, nota3)  # mantém a validação de tipo e limites
+
+    soma_decimos = sum(round(n * 10) for n in (nota1, nota2, nota3))
+
+    if soma_decimos >= LIMITE_APROVACAO:
+        return "Aprovado"
+
+    if soma_decimos >= LIMITE_RECUPERACAO:
+        return "Recuperação"
+
+    return "Reprovado"
+
+    #for nota in [nota1, nota2, nota3]:
+        #validar_nota(nota)
+
+    #media = calcular_media(nota1, nota2, nota3)
+
+    #if media >= 7:
+        #return "Aprovado"
+        
+    #if media >= 5:
+        #return "Recuperação"
+   
+    #return "Reprovado"
+
+
 def validar_nome(nome):
     
     if not isinstance(nome, str):
@@ -63,23 +97,6 @@ def validar_nome(nome):
 
     if len(nome) > 50:
         raise ValueError("Nome inválido. O nome não pode ter mais de 50 caracteres.")
-
-
-def verificar_situacao(nota1, nota2, nota3):
-
-    for nota in [nota1, nota2, nota3]:
-        validar_nota(nota)
-
-    media = calcular_media(nota1, nota2, nota3)
-
-    if media >= 7:
-        return "Aprovado"
-        
-    if media >= 5:
-        return "Recuperação"
-   
-    
-    return "Reprovado"
 
 
 def gerar_boletim(nome, nota1, nota2, nota3):

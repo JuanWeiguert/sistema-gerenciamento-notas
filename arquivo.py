@@ -26,3 +26,4 @@ def carregar_alunos(caminho_arquivo):
     except FileNotFoundError:
 
         return []
+

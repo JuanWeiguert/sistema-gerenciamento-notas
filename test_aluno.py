@@ -235,6 +235,23 @@ def test_terceira_nota_negativa_dar_erro():
     with pytest.raises(ValueError):
         verificar_situacao(8, 7, -1)
 
+def test_aluno_media_decimal():
+
+    resultado = verificar_situacao(0.2, 8.2, 6.6) # media = 5.0
+
+    assert resultado == "Recuperação"
+
+@pytest.mark.parametrize("n1, n2, n3, esperado", [
+    (0.2, 8.2, 6.6, "Recuperação"),  # soma 15,0: antes dava 4.999999999999999
+    (0.2, 8.7, 6.1, "Recuperação"),
+    (6.6, 9.7, 4.7, "Aprovado"),     # soma 21,0: antes dava 6.999999999999999
+    (7.1, 9.2, 4.7, "Aprovado"),
+    (4, 5, 5, "Reprovado"),          # média 4,666...: logo abaixo do 5
+    (6.9, 7, 7, "Recuperação"),      # média 6,966...: logo abaixo do 7
+])
+def test_situacao_nas_fronteiras_com_decimais(n1, n2, n3, esperado):
+    assert verificar_situacao(n1, n2, n3) == esperado
+
 
 def test_gerar_boletim_aluno_aprovado():
 
@@ -328,7 +345,6 @@ def test_adicionar_aluno_nome_igual_maiusculas_minusculas():
     assert len(alunos) == 1
     assert alunos[0]["nome"] == "Juan"
 
-
 def test_adicionar_aluno_retorna_lista_atualizada():
     alunos = []
 
@@ -337,6 +353,9 @@ def test_adicionar_aluno_retorna_lista_atualizada():
     assert resultado is alunos
     assert len(resultado) == 1
     assert resultado[0]["nome"] == "Juan"
+
+
+
 
 
 def test_buscar_aluno_pelo_nome():
