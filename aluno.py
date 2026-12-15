@@ -70,19 +70,6 @@ def verificar_situacao(nota1, nota2, nota3):
 
     return "Reprovado"
 
-    #for nota in [nota1, nota2, nota3]:
-        #validar_nota(nota)
-
-    #media = calcular_media(nota1, nota2, nota3)
-
-    #if media >= 7:
-        #return "Aprovado"
-        
-    #if media >= 5:
-        #return "Recuperação"
-   
-    #return "Reprovado"
-
 
 def validar_nome(nome):
     
